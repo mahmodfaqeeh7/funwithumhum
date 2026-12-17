@@ -1,0 +1,28 @@
+{
+  "provider": "elevenlabs-music",
+  "loudnessLufs": -20,
+  "loopSeconds": 75,
+  "cues": {
+    "curious": {
+      "file": "music/curious.mp3",
+      "prompt": "Light curious storytelling underscore for a teen animated story, plucked strings and soft marimba, gentle pizzicato bass, a little mischievous, 96 BPM, steady energy with no big build or ending, instrumental, no vocals, not childish",
+      "ready": false
+    },
+    "mischief": {
+      "file": "music/mischief.mp3",
+      "prompt": "Playful sneaky underscore, muted bassoon and pizzicato strings tiptoeing, light brushed percussion, comedic tension for a teen cartoon, 104 BPM, steady energy with no big build or ending, instrumental, no vocals, not a nursery tune",
+      "ready": false
+    },
+    "tension": {
+      "file": "music/tension.mp3",
+      "prompt": "Mysterious small-town tension underscore, low warm synth drone, soft ticking pulse, distant bells, quiet unease, 88 BPM, steady energy with no big build or ending, instrumental, no vocals",
+      "ready": false
+    },
+    "reflective": {
+      "file": "music/reflective.mp3",
+      "prompt": "Warm reflective underscore, soft piano and gentle acoustic guitar with light string pad, hopeful and thoughtful ending feeling, 72 BPM, steady energy with no big build or ending, instrumental, no vocals",
+      "ready": false
+    }
+  },
+  "note": "Library for Humhum family (not generated yet). \u2248 4,500 credits once with `npm run music` \u2014 needs Mahmoud's yes."
+}

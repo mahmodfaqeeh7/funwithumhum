@@ -1,0 +1,66 @@
+{
+  "provider": "elevenlabs",
+  "outputFormat": "mp3_44100_128",
+  "note": "One picture, two audio tracks. EN is the main track and sets the timing; AR is voiced after EN and fitted to each EN line (scripts/voice-chapters.mjs --lang=ar).",
+  "langs": {
+    "en": {
+      "voiceIdEnv": "ELEVENLABS_VOICE_ID_EN",
+      "voiceName": "[CHOOSE] calm storyteller from the ElevenLabs library",
+      "model": "eleven_v4",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.8,
+        "style": 0,
+        "use_speaker_boost": true
+      },
+      "primer": "",
+      "defaultTone": "calm storyteller, warm, a little playful, medium pace, never childish",
+      "pronunciation": {
+        "Humhum": "Hum-hum",
+        "Teta": "Tay-ta"
+      }
+    },
+    "ar": {
+      "voiceIdEnv": "ELEVENLABS_VOICE_ID_AR",
+      "voiceName": "[CHOOSE] Jordanian/Levantine voice",
+      "dialect": "Jordanian / Levantine (هسا, never هلأ)",
+      "model": "eleven_v4",
+      "settings": {
+        "stability": 0.5,
+        "similarity_boost": 0.9,
+        "style": 0,
+        "use_speaker_boost": true
+      },
+      "primer": "يا زلمة، هسا بدي أحكيلك إشي، والله إشي مهم كتير. شو رأيك؟ خلينا نحكي فيه.",
+      "primerNote": "Primer: a short sentence full of Jordanian markers spoken before each take so the model locks the accent; it is cut out automatically (line cuts start after it).",
+      "defaultTone": "calm Jordanian storyteller, warm, a little playful, medium pace",
+      "fit": {
+        "maxTempo": 1.15,
+        "note": "AR line longer than its EN line → sped up to at most 1.15×; beyond that the line is flagged ⛔ and must be shortened. Shorter → padded with silence."
+      },
+      "pronunciation": {
+        "الـ Shorts": "الشورتس",
+        "Shorts": "شورتس",
+        "ChatGPT": "تشات جي بي تي",
+        "الـ AI": "الإيه آي",
+        "AI": "إيه آي",
+        "الـ trend": "الترِند",
+        "trend": "ترِند",
+        "post": "بوست",
+        "wow": "واو"
+      }
+    }
+  },
+  "seed": 4242,
+  "chunkChars": 380,
+  "chapterTones": {},
+  "cleanup": "L",
+  "cleanupChains": {
+    "L": "highpass=f=70,acompressor=threshold=-20dB:ratio=2:attack=8:release=120",
+    "A": "highpass=f=80,afftdn=nr=14:nf=-42:tn=1,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
+    "B": "highpass=f=80,arnndn=m=tools/rnnoise/cb.rnnn:mix=0.85,afftdn=nr=14:nf=-42:tn=1,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
+    "C": "highpass=f=80,arnndn=m=tools/rnnoise/sh.rnnn:mix=0.9,afftdn=nr=10:nf=-45:tn=1,agate=threshold=0.012:ratio=3:attack=5:release=150,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
+    "D": "highpass=f=70,equalizer=f=350:t=q:w=1.2:g=-3,equalizer=f=3200:t=q:w=1.5:g=3,aexciter=amount=2:drive=6:blend=0:freq=6500:ceil=16000,highshelf=f=9000:g=4,acompressor=threshold=-20dB:ratio=2:attack=8:release=120"
+  },
+  "cleanupNote": "L = light chain for clean library voices (default). A–D = chains tuned for a home-recorded clone (from the first channel)."
+}

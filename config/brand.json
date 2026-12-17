@@ -1,0 +1,31 @@
+{
+  "name": "Humhum family",
+  "tagline": "One town. One strange rule. One chubby kid who has to fix it.",
+  "taglineAr": "حارة غريبة… وحمحم لازم يحلّها",
+  "audience": "Teens 13+ (not made for kids)",
+  "languages": {"primary": "en", "tracks": ["en", "ar"], "arDialect": "Jordanian / Levantine"},
+  "style": "Warm sunset storybook: cream paper days, deep-teal nights, rounded bold type. Two alternating art styles: cartoon (A) and blocky/voxel (B), both original.",
+  "colors": {
+    "night":   {"hex": "#123C44", "use": "Dark scenes, night town, panels behind text (deep teal)"},
+    "navy":    {"hex": "#1D5661", "use": "Cards and gradients on dark scenes (teal)"},
+    "cobalt":  {"hex": "#F2B33D", "use": "Secondary accent: mustard (sunlight, arrows, glows)"},
+    "orange":  {"hex": "#E8503A", "use": "The ONE highlight per frame: tomato red (key word, the strange thing)"},
+    "paper":   {"hex": "#FFF4E2", "use": "Cream: day backgrounds and text on dark"},
+    "mist":    {"hex": "#C9B79C", "use": "Sand: secondary text, captions, soft lines"},
+    "ink":     {"hex": "#2B1D1A", "use": "Outlines and text on cream"},
+    "hoodie":  {"hex": "#FF8A1F", "use": "Humhum's hoodie ONLY (his signature colour)"}
+  },
+  "fonts": {
+    "display_en": "Fredoka 600/700 (titles, thumbnails, captions)",
+    "body_en": "Nunito 600/800 (small text)",
+    "arabic": "Baloo Bhaijaan 2 600/800 (Arabic text) · Lalezar (Arabic thumbnails)",
+    "numbers": "Fredoka"
+  },
+  "rules": [
+    "Tomato red is used for one thing per frame",
+    "Humhum always wears the orange hoodie with the tiny cap; nobody else wears that orange",
+    "Thumbnails: Humhum's expression + the problem object, max 3 words",
+    "On-screen text stays minimal (both audio tracks share one picture)",
+    "Original characters only: no Roblox/Minecraft UI, logos or avatars, no known superheroes"
+  ]
+}
