@@ -54,6 +54,8 @@ export type CharacterProps = {
   tilt?: number;
   /** walk cycle phase in cycles (e.g. frame / 18); undefined = standing */
   walk?: number;
+  /** eyes closed, really asleep (mouth relaxed, breathing slower) */
+  sleep?: boolean;
   /** key light: x -1 (from the left) … 1 (from the right); strength 0..1; rim = colour of a rim light (street lamp, sunset) */
   light?: {x?: number; strength?: number; rim?: string};
 };

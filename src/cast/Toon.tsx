@@ -171,7 +171,7 @@ const Shade: React.FC<{id: string; shape: (fill: string, dx?: number, dy?: numbe
 
 export const Toon: React.FC<CharacterProps & {relative?: boolean}> = ({
   who, expression = 'neutral', pose = 'idle', look, talk = 0, alive = true, extras = true, flip, height = 520, style, relative,
-  turn = 0, tilt = 0, walk, light,
+  turn = 0, tilt = 0, walk, light, sleep,
 }) => {
   const s = castOf(who);
   const g = GEO[s.build];
@@ -184,7 +184,7 @@ export const Toon: React.FC<CharacterProps & {relative?: boolean}> = ({
   const laughing = alive && expression === 'laughing';
   const bob = (walking ? -Math.abs(Math.sin(ph)) * 10 : 0) + (laughing ? Math.sin(f * 1.3) * 4 : 0);
   const bt = (f + seed) % 110;
-  const blink = alive && bt < 5 ? 1 : 0;
+  const blink = sleep ? 1 : alive && bt < 5 ? 1 : 0;
   const k = relative ? s.scale / 1.3 : 1;
   const tu = Math.max(-1, Math.min(1, turn));
   // head follows speech a little (nods) and leans into a laugh

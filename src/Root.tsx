@@ -17,6 +17,7 @@ import {ExpressionSheet, FamilySheet, PoseSheet} from './cast/CastSheet';
 import {BuildTest, BUILD_TEST_FRAMES} from './BuildTest';
 import {LightsShort, SOLO001} from './stories/LightsShort';
 import {soloTimeline} from './board/solo';
+import {EP001, HourkeeperEpisode, hourkeeperFrames} from './stories/hourkeeper/HourkeeperEpisode';
 import {HomeTest, LIFE_SCENE, LIFE_TEST_FRAMES, LifeTest, StreetTest} from './LifeTest';
 
 loadBrandFonts();
@@ -65,7 +66,12 @@ export const Root: React.FC = () => (
       <Composition id="BoardDemo" component={BoardDemo} durationInFrames={BOARD_DEMO_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="SceneGallery" component={SceneGallery} durationInFrames={720} fps={30} width={1920} height={1080} />
     </Folder>
-    {EPISODES.map((ep) => {
+    <Folder name="E001-Hourkeeper">
+      <Composition id="E001" component={HourkeeperEpisode} fps={30} width={1920} height={1080} durationInFrames={300}
+        defaultProps={{manifest: EP001, lang: 'en' as const}}
+        calculateMetadata={({props}) => ({durationInFrames: hourkeeperFrames((props.manifest as Manifest | undefined) ?? EP001)})} />
+    </Folder>
+    {EPISODES.filter((ep) => ep.comp !== 'E001').map((ep) => {
       const ids = compIds(ep.comp);
       return (
         <Folder key={ep.id} name={ep.comp}>
