@@ -17,7 +17,7 @@ const BoardBeat: React.FC = () => {
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <div style={{position: 'absolute', inset: 0, transform: `scale(${cam.s}) translate(${cam.x}px, ${cam.y}px)`, transformOrigin: '50% 50%'}}>
         <BoardSurface />
-        <Pop at={0} x={520} y={600}><Toon who="humhum" expression={f < 40 ? 'neutral' : 'worried'} pose={f < 40 ? 'idle' : 'chin'} height={760} /></Pop>
+        <Pop at={0} x={520} y={600}><Toon who="hum" expression={f < 40 ? 'neutral' : 'worried'} pose={f < 40 ? 'idle' : 'chin'} height={760} /></Pop>
         <Write at={8} x={1300} y={300} text="In this town… nobody laughs." hi="laughs." size={86} />
         <Bubble at={40} x={1350} y={640} w={420}>
           <div style={{background: C.paper, border: `8px solid ${C.ink}`, borderRadius: 26, padding: '18px 10px', textAlign: 'center', fontFamily: F.en, fontWeight: 700, fontSize: 64, color: C.orange, lineHeight: 1}}>
@@ -25,7 +25,7 @@ const BoardBeat: React.FC = () => {
           </div>
         </Bubble>
         <Arrow at={70} from={[1600, 520]} to={[2050, 700]} color={C.cobalt} />
-        <Pop at={66} x={2300} y={640}><Blocky who="humhum" expression="panic" pose="handsUp" height={700} /></Pop>
+        <Pop at={66} x={2300} y={640}><Blocky who="hum" expression="panic" pose="handsUp" height={700} /></Pop>
         <Stamp at={96} x={2300} y={180} text="RULE #1" />
         <Write at={116} x={2300} y={1180} text="style A → style B" size={70} color={C.cobalt} />
       </div>

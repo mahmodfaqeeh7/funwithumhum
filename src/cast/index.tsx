@@ -4,7 +4,7 @@ import {Toon} from './Toon';
 import type {CharacterProps} from './types';
 
 export * from './types';
-export {CAST, castOf, HUMHUM} from './cast';
+export {CAST, castOf, HUM} from './cast';
 export {Toon} from './Toon';
 export {Blocky} from './Blocky';
 

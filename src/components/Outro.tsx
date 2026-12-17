@@ -27,7 +27,7 @@ export const Outro: React.FC<OutroProps> = ({nextTitle, lang = 'en', art = 'toon
     <AbsoluteFill>
       <Backdrop mode="day" glow={0.3} />
       <div style={{position: 'absolute', right: 60, bottom: 10, transform: `translateY(${(1 - pose) * 400}px)`}}>
-        <Ch who="humhum" expression={subscribed ? 'laughing' : 'happy'} pose={subscribed ? 'cheer' : 'wave'} height={760} />
+        <Ch who="hum" expression={subscribed ? 'laughing' : 'happy'} pose={subscribed ? 'cheer' : 'wave'} height={760} />
       </div>
       <div style={{position: 'absolute', left: 1000, top: 250, width: 520, ...textStyle(lang), display: 'flex', flexDirection: 'column', alignItems: lang === 'ar' ? 'flex-end' : 'flex-start', gap: 24}}>
         <div style={{fontWeight: 700, fontSize: 78, lineHeight: 1.1, color: C.night, opacity: l1, transform: `translateY(${(1 - l1) * 30}px)`}}>{t.q}</div>

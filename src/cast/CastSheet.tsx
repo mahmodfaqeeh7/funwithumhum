@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {C, F} from '../brand';
 import {Blocky} from './Blocky';
-import {CAST, HUMHUM} from './cast';
+import {CAST, HUM} from './cast';
 import {Toon} from './Toon';
 import {EXPRESSIONS, POSES} from './types';
 
@@ -32,8 +32,8 @@ export const FamilySheet: React.FC<SheetProps> = ({style}) => {
     <Sheet title={`The family — ${style === 'blocky' ? 'style B (blocky)' : 'style A (cartoon)'}`}>
       {Object.values(CAST).map((c) => (
         <div key={c.id} style={{width: 292}}>
-          <Ch who={c} relative height={720} expression={c.id === 'humhum' ? 'happy' : c.id === 'lulu' ? 'sly' : c.id === 'dad' ? 'proud' : c.id === 'tutu' ? 'laughing' : 'neutral'}
-            pose={c.id === 'humhum' ? 'wave' : c.id === 'dad' ? 'point' : c.id === 'mom' ? 'hips' : c.id === 'lulu' ? 'shrug' : c.id === 'tutu' ? 'cheer' : 'idle'} />
+          <Ch who={c} relative height={720} expression={c.id === 'hum' ? 'happy' : c.id === 'sara' ? 'sly' : c.id === 'dad' ? 'proud' : c.id === 'maya' ? 'laughing' : 'neutral'}
+            pose={c.id === 'hum' ? 'wave' : c.id === 'dad' ? 'point' : c.id === 'mom' ? 'hips' : c.id === 'sara' ? 'shrug' : c.id === 'maya' ? 'cheer' : 'idle'} />
           <Label sub={c.role}>{c.name.en}</Label>
         </div>
       ))}
@@ -42,10 +42,10 @@ export const FamilySheet: React.FC<SheetProps> = ({style}) => {
 };
 
 /** Every expression for one character (Humhum by default). */
-export const ExpressionSheet: React.FC<SheetProps & {who?: string}> = ({style, who = 'humhum'}) => {
+export const ExpressionSheet: React.FC<SheetProps & {who?: string}> = ({style, who = 'hum'}) => {
   const Ch = Char(style);
   return (
-    <Sheet title={`${CAST[who]?.name.en ?? HUMHUM.name.en} — expressions`}>
+    <Sheet title={`${CAST[who]?.name.en ?? HUM.name.en} — expressions`}>
       {EXPRESSIONS.map((e) => (
         <div key={e} style={{width: 254}}>
           <Ch who={who} expression={e} height={330} alive={false} style={{display: 'block', margin: '0 auto'}} />
@@ -57,10 +57,10 @@ export const ExpressionSheet: React.FC<SheetProps & {who?: string}> = ({style, w
 };
 
 /** Every pose for one character. */
-export const PoseSheet: React.FC<SheetProps & {who?: string}> = ({style, who = 'humhum'}) => {
+export const PoseSheet: React.FC<SheetProps & {who?: string}> = ({style, who = 'hum'}) => {
   const Ch = Char(style);
   return (
-    <Sheet title={`${CAST[who]?.name.en ?? HUMHUM.name.en} — poses`}>
+    <Sheet title={`${CAST[who]?.name.en ?? HUM.name.en} — poses`}>
       {POSES.map((p, i) => (
         <div key={p} style={{width: 445}}>
           <Ch who={who} pose={p} expression={(['neutral', 'happy', 'sly', 'panic', 'thinking', 'laughing', 'worried', 'proud'] as const)[i]} height={420} alive={false} style={{display: 'block', margin: '0 auto'}} />

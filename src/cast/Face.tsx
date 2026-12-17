@@ -26,8 +26,8 @@ export const FACE: Record<Expression, {eye: Eye; brow: Brow; mouth: Mouth; blush
 };
 
 /** Cartoon face drawn around (0,0) for a head of radius r. */
-export const Face: React.FC<{r: number; expression: Expression; look?: {x: number; y: number}; blink?: number; talk?: number; glasses?: boolean; mustache?: string; skin: string}> = ({
-  r, expression, look, blink = 0, talk = 0, glasses, mustache, skin,
+export const Face: React.FC<{r: number; expression: Expression; look?: {x: number; y: number}; blink?: number; talk?: number; glasses?: boolean; mustache?: string; skin: string; turn?: number}> = ({
+  r, expression, look, blink = 0, talk = 0, glasses, mustache, skin, turn = 0,
 }) => {
   const f = FACE[expression];
   const ex = r * 0.38, ey = r * 0.04, es = r * 0.17;
@@ -36,8 +36,14 @@ export const Face: React.FC<{r: number; expression: Expression; look?: {x: numbe
   const pr = es * (f.pupil ?? 0.58);
   const sw = r * 0.055; // ink stroke width
 
+  // 2.5D: the eye on the side we turn towards gets narrower and moves in (it is further away)
+  const far = (side: -1 | 1) => Math.max(0, side * turn);
   const eye = (side: -1 | 1) => {
-    const cx = side * ex, cy = ey;
+    const cx = side * ex * (1 - far(side) * 0.28), cy = ey;
+    const sxk = 1 - far(side) * 0.38;
+    return <g key={side} transform={`translate(${cx} 0) scale(${sxk} 1) translate(${-cx} 0)`}>{eyeInner(side, cx, cy)}</g>;
+  };
+  const eyeInner = (side: -1 | 1, cx: number, cy: number) => {
     const kind: Eye = blink > 0.6 ? 'closedHappy' : f.eye;
     if (kind === 'closedHappy') {
       // ^ ^ (or a flat blink line)
@@ -71,8 +77,8 @@ export const Face: React.FC<{r: number; expression: Expression; look?: {x: numbe
   };
 
   const brow = (side: -1 | 1) => {
-    const cx = side * ex, cy = ey - es * 1.55 - f.brow.lift * r * 0.006;
-    const len = es * 1.05;
+    const cx = side * ex * (1 - far(side) * 0.28), cy = ey - es * 1.55 - f.brow.lift * r * 0.006;
+    const len = es * 1.05 * (1 - far(side) * 0.35);
     // inner end is toward the nose (x→0)
     const a = (f.brow.tilt * Math.PI) / 180;
     // tilt>0 → inner end lower (angry); tilt<0 → inner end higher (worried)
@@ -120,21 +126,21 @@ export const Face: React.FC<{r: number; expression: Expression; look?: {x: numbe
   };
 
   return (
-    <g>
+    <g transform={`translate(${turn * r * 0.3} 0)`}>
       {f.blush > 0 && [-1, 1].map((s) => (
-        <ellipse key={`c${s}`} cx={s * r * 0.58} cy={r * 0.33} rx={r * 0.17} ry={r * 0.1} fill="#E8503A" opacity={f.blush * 0.45} />
+        <ellipse key={`c${s}`} cx={s * r * 0.58 * (1 - far(s as -1 | 1) * 0.3)} cy={r * 0.33} rx={r * 0.17} ry={r * 0.1} fill="#E8503A" opacity={f.blush * 0.45} />
       ))}
       {eye(-1)}{eye(1)}
       {brow(-1)}{brow(1)}
       {/* nose: a small soft bump */}
-      <path d={`M ${-r * 0.06} ${r * 0.27} Q 0 ${r * 0.34} ${r * 0.06} ${r * 0.27}`} stroke={INK} strokeWidth={sw * 0.7} fill="none" strokeLinecap="round" opacity={0.6} />
+      <path d={`M ${-r * 0.06 + turn * r * 0.1} ${r * 0.27} Q ${turn * r * 0.16} ${r * 0.34} ${r * 0.06 + turn * r * 0.1} ${r * 0.27}`} stroke={INK} strokeWidth={sw * 0.7} fill="none" strokeLinecap="round" opacity={0.6} />
       {mustache && (
         <path d={`M 0 ${r * 0.36} C ${-r * 0.12} ${r * 0.3}, ${-r * 0.38} ${r * 0.3}, ${-r * 0.42} ${r * 0.5} C ${-r * 0.25} ${r * 0.43}, ${-r * 0.1} ${r * 0.47}, 0 ${r * 0.42}
           C ${r * 0.1} ${r * 0.47}, ${r * 0.25} ${r * 0.43}, ${r * 0.42} ${r * 0.5} C ${r * 0.38} ${r * 0.3}, ${r * 0.12} ${r * 0.3}, 0 ${r * 0.36} Z`} fill={mustache} />
       )}
       {mouth()}
       {glasses && [-1, 1].map((s) => (
-        <circle key={`g${s}`} cx={s * ex} cy={ey} r={es * 1.55} fill="rgba(255,255,255,.12)" stroke={INK} strokeWidth={sw * 0.9} />
+        <ellipse key={`g${s}`} cx={s * ex * (1 - far(s as -1 | 1) * 0.28)} cy={ey} ry={es * 1.55} rx={es * 1.55 * (1 - far(s as -1 | 1) * 0.38)} fill="rgba(255,255,255,.12)" stroke={INK} strokeWidth={sw * 0.9} />
       ))}
       {glasses && <path d={`M ${-ex + es * 1.55} ${ey} Q 0 ${ey - es * 0.6} ${ex - es * 1.55} ${ey}`} stroke={INK} strokeWidth={sw * 0.9} fill="none" />}
     </g>

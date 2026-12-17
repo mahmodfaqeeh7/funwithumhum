@@ -3,7 +3,7 @@
 > **The house standard is `docs/PLAYBOOK.md`. Read it before any episode work and follow it exactly.**
 
 You are the production director for the YouTube channel **Humhum family**. Mahmoud is the creative director and publisher; you handle production.
-Teen story channel (13+, **not** "Made for Kids"): «In this town…» and «What if…» stories starring **Humhum** — a little chubby, funny, lovable and smart kid who gets himself into problems and solves them with a clever idea.
+Teen story channel (13+, **not** "Made for Kids"): «In this town…» and «What if…» stories starring **Hum (حم)** — a little chubby, funny, lovable and smart kid who gets himself into problems and solves them with a clever idea.
 **English is the main track; Arabic (Jordanian) is a second audio track on the same video.**
 
 ## Golden rules
@@ -41,7 +41,8 @@ The golden rules and `docs/PLAYBOOK.md` win when a skill disagrees.
 ## Brand (source of truth: `config/brand.json`, mirrored in `src/brand.ts`)
 Warm sunset: deep teal `#123C44` / teal `#1D5661` (nights, panels) · cream `#FFF4E2` (days, text on dark) · mustard `#F2B33D` (accent, arrows) · **tomato `#E8503A` = one thing per frame** · sand `#C9B79C` · ink `#2B1D1A` · Humhum's hoodie `#FF8A1F` (only him).
 Fonts: Fredoka 600/700 (EN display), Nunito (EN body), Baloo Bhaijaan 2 (AR), Lalezar (AR thumbnails).
-Cast (`src/cast/`): Humhum, Lulu (older sister), Baba Hamdi, Mama Suha, Teta Fofo, Tutu (cousin) — names marked [CONFIRM] until Mahmoud approves. Two styles: **A toon** / **B blocky**, alternating per episode.
+Cast (`src/cast/`): **Hum (حم)** — the main character; Sara (سارة, older sister), Dad Omar (عمر), Mom Lina (لينا), Teta Maryam (مريم), Maya (مايا, little cousin). Names must read the same in English and Arabic. Two styles: **A toon** / **B blocky**, alternating per episode.
+Sets (`src/sets/`): `CityStreet` (tall Amman-style buildings in one-point perspective with parallax, lamps, roof tanks), `HomeRoom` (living room in perspective) — both take `tod: day | sunset | night`. Characters are 2.5D: `turn`, `tilt`, `walk`, `talk`, `light`. Test: composition `LifeTest`.
 
 ## Pipeline
 | Phase | What | Gate |

@@ -103,7 +103,7 @@ const EndCard: React.FC<{cta: Text2; lang: Lang}> = ({cta, lang}) => {
   const a = spring({frame: f, fps, config: {damping: 12}});
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', gap: 30, ...textStyle(lang)}}>
-      <div style={{transform: `scale(${a})`}}><Toon who="humhum" expression="happy" pose="wave" height={720} /></div>
+      <div style={{transform: `scale(${a})`}}><Toon who="hum" expression="happy" pose="wave" height={720} /></div>
       <div style={{fontWeight: 700, fontSize: 76, color: C.paper, opacity: a, textAlign: 'center', textShadow: `0 6px 0 ${C.ink}`}}>{t2(cta, lang)}</div>
       <div style={{fontFamily: 'Fredoka', fontWeight: 700, fontSize: 60, color: C.cobalt, direction: 'ltr', opacity: a}}>Humhum family</div>
     </AbsoluteFill>

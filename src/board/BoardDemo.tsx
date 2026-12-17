@@ -212,7 +212,7 @@ export const BoardDemo: React.FC = () => {
         <Write m={6} d={2.2} x={4100} y={1300} text="كل سنة… أقل" size={52} />
 
         {/* 8 · the host */}
-        <Pop m={7} d={0.3} x={4860} y={700}><Toon who="humhum" expression="sly" pose="point" height={620} /></Pop>
+        <Pop m={7} d={0.3} x={4860} y={700}><Toon who="hum" expression="sly" pose="point" height={620} /></Pop>
         <Pop m={7} d={1.0} x={4500} y={430} from="scale">
           <div style={{fontFamily: F.ar, fontWeight: 900, fontSize: 56, color: C.night, background: C.paper, borderRadius: 30, padding: '18px 40px', boxShadow: '0 20px 40px rgba(0,0,0,.4)'}}>
             المشكلة مش فيك… <span style={{color: '#D8431B'}}>بالإصبع</span>

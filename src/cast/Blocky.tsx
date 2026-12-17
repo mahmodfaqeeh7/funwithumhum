@@ -141,12 +141,14 @@ const HairBlocks: React.FC<{s: CharacterSpec; x: number; y: number; S: number; l
 };
 
 export const Blocky: React.FC<CharacterProps & {relative?: boolean}> = ({
-  who, expression = 'neutral', pose = 'idle', look, talk = 0, alive = true, extras = true, flip, height = 520, style, relative,
+  who, expression = 'neutral', pose = 'idle', look, talk = 0, alive = true, extras = true, flip, height = 520, style, relative, turn = 0, walk, tilt = 0,
 }) => {
   const s = castOf(who);
   const g = GEO[s.build];
+  const tu = Math.max(-1, Math.min(1, turn));
+  const ph = walk !== undefined ? walk * Math.PI * 2 : null;
   const f = useCurrentFrame();
-  const seed = s.id.length * 37;
+  const seed = [...s.id].reduce((a, c) => a * 31 + c.charCodeAt(0), 7) % 997;
   const bob = alive ? Math.round(Math.sin((f + seed) / 12) * 2) : 0; // stepped, voxel-ish
   const blink = alive && (f + seed) % 110 < 5 ? 1 : 0;
   const k = relative ? s.scale / 1.3 : 1;
@@ -155,8 +157,10 @@ export const Blocky: React.FC<CharacterProps & {relative?: boolean}> = ({
   const bodyTop = legTop - g.bodyH;
   const S = g.headS;
   const hx = 200 - S / 2, hy = bodyTop - S + 8 + bob;
-  const [aL, aR0] = ANG[pose];
-  const aR = pose === 'wave' ? aR0 + Math.sin(f / 4) * 18 : aR0;
+  const [aL0, aR0] = ANG[pose];
+  const swing = ph !== null && pose === 'idle' ? Math.sin(ph) * 22 : 0;
+  const aL = aL0 + swing;
+  const aR = pose === 'wave' ? aR0 + Math.sin(f / 4) * 18 : aR0 + swing;
   const arm = (side: -1 | 1, ang: number) => {
     const px = 200 + side * (g.bodyW / 2 + g.armW / 2) - (side === 1 ? 4 : -4);
     const py = bodyTop + 8;
@@ -178,7 +182,7 @@ export const Blocky: React.FC<CharacterProps & {relative?: boolean}> = ({
       <g transform={`${flip ? 'translate(400 0) scale(-1 1) ' : ''}translate(200 ${GROUND}) scale(${k}) translate(-200 ${-GROUND})`}>
         <rect x={200 - g.bodyW * 0.6} y={GROUND - 4} width={g.bodyW * 1.3} height={14} fill={INK} opacity={0.16} />
         {[-1, 1].map((q) => (
-          <g key={q}>
+          <g key={q} transform={ph !== null ? `rotate(${Math.sin(ph + (q === 1 ? Math.PI : 0)) * 20} ${200 + q * g.gap} ${legTop})` : undefined}>
             <Box x={200 + q * g.gap - g.legW / 2} y={legTop} w={g.legW} h={g.legH - 18} color={s.bottom} noTop />
             <Box x={200 + q * g.gap - g.legW / 2} y={GROUND - 20} w={g.legW} h={20} color={s.shoes} noTop />
           </g>
@@ -219,8 +223,8 @@ export const Blocky: React.FC<CharacterProps & {relative?: boolean}> = ({
             <rect x={hx + S * 0.84} y={hy - S * 0.06} width={S * 0.08} height={S * 0.08} />
           </g>
         )}
-        <g transform={`translate(${ex} ${ey + (s.hair === 'scarf' ? S * 0.06 : 0)})`}>
-          <BlockFace S={s.hair === 'scarf' ? S * 0.82 : S} expression={expression} look={look} blink={blink} talk={talk} skin={s.skin}
+        <g transform={`translate(${ex + tu * S * 0.14} ${ey + (s.hair === 'scarf' ? S * 0.06 : 0)}) rotate(${tilt})`}>
+          <BlockFace S={s.hair === 'scarf' ? S * 0.82 : S} expression={expression} look={look ?? {x: tu * 0.7, y: 0}} blink={blink} talk={talk} skin={s.skin}
             glasses={s.accessories.includes('glasses')} mustache={s.accessories.includes('mustache') ? s.hairColor : undefined} />
         </g>
         {pose === 'chin' && arm(-1, aL)}

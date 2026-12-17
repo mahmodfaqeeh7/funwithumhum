@@ -10,7 +10,7 @@ export type CharacterSceneProps = {
 };
 
 /** One family member on screen with a speech panel. Breathing + blinking come from the character itself. */
-export const Character: React.FC<CharacterSceneProps> = ({who = 'humhum', expression = 'neutral', pose = 'idle', art = 'toon', caption, side = 'right', mode = 'day', lang = 'en'}) => {
+export const Character: React.FC<CharacterSceneProps> = ({who = 'hum', expression = 'neutral', pose = 'idle', art = 'toon', caption, side = 'right', mode = 'day', lang = 'en'}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const enter = spring({frame: f, fps, config: {damping: 13}});

@@ -39,7 +39,7 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, cha
   const wordFont = lang === 'ar' ? {fontFamily: 'Lalezar', direction: 'rtl' as const} : {fontFamily: 'Fredoka', fontWeight: 700, direction: 'ltr' as const, letterSpacing: -4};
   const ch = character && (
     <div style={{position: 'absolute', left: `calc(50% + ${character.x ?? 0}px)`, bottom: character.y ?? -20, transform: 'translateX(-50%)', filter: 'drop-shadow(0 14px 24px rgba(0,0,0,.4))'}}>
-      <Character who={character.who ?? 'humhum'} expression={character.expression ?? 'panic'} pose={character.pose ?? 'handsUp'} art={character.art} flip={character.flip}
+      <Character who={character.who ?? 'hum'} expression={character.expression ?? 'panic'} pose={character.pose ?? 'handsUp'} art={character.art} flip={character.flip}
         height={character.height ?? 680} alive={false} />
     </div>
   );

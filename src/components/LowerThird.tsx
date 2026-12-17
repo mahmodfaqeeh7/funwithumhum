@@ -6,7 +6,7 @@ import type {Expression} from '../cast/types';
 export type LowerThirdProps = {title: string; badge?: string; who?: string; expression?: Expression; withCharacter?: boolean; lang?: Lang};
 
 /** Transparent overlay: name plate (+ optional character) slides in, out at the end. */
-export const LowerThird: React.FC<LowerThirdProps> = ({title, badge, who = 'humhum', expression = 'happy', withCharacter = true, lang = 'en'}) => {
+export const LowerThird: React.FC<LowerThirdProps> = ({title, badge, who = 'hum', expression = 'happy', withCharacter = true, lang = 'en'}) => {
   const f = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   const inn = spring({frame: f, fps, config: {damping: 16}});

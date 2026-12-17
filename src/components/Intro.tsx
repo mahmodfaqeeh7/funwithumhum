@@ -29,7 +29,7 @@ export const Intro: React.FC<{lang?: Lang; art?: 'toon' | 'blocky'}> = ({lang = 
         {Array.from({length: 22}, (_, i) => <rect key={i} x={140 + i * 82} y={150 + (i % 3) * 14} width={18} height={22} rx={3} fill={C.cobalt} opacity={(i + Math.floor(f / 8)) % 4 ? 0.85 : 0.25} />)}
       </svg>
       <div style={{position: 'absolute', left: 170, bottom: 40, transform: `translateY(${(1 - hop) * 700}px) rotate(${(1 - hop) * -12}deg)`}}>
-        <Ch who="humhum" expression={f > 70 ? 'proud' : 'happy'} pose={f > 70 ? 'hips' : 'wave'} height={760} />
+        <Ch who="hum" expression={f > 70 ? 'proud' : 'happy'} pose={f > 70 ? 'hips' : 'wave'} height={760} />
       </div>
       <div style={{position: 'absolute', left: 760, top: 300, display: 'flex', flexDirection: 'column', alignItems: 'flex-start'}}>
         <div style={{display: 'flex', fontFamily: F.en, fontWeight: 700, fontSize: 210, lineHeight: 1, color: C.orange, direction: 'ltr',

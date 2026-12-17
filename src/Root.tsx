@@ -15,6 +15,7 @@ import {BubbleDemo, BUBBLE_DEMO_FRAMES} from './board/BubbleDemo';
 import {RevealsDemo, REVEALS_DEMO_FRAMES} from './board/RevealsDemo';
 import {ExpressionSheet, FamilySheet, PoseSheet} from './cast/CastSheet';
 import {BuildTest, BUILD_TEST_FRAMES} from './BuildTest';
+import {HomeTest, LIFE_SCENE, LIFE_TEST_FRAMES, LifeTest, StreetTest} from './LifeTest';
 
 loadBrandFonts();
 
@@ -31,10 +32,15 @@ export const Root: React.FC = () => (
       {(['toon', 'blocky'] as const).map((st) => (
         <Folder key={st} name={st === 'toon' ? 'A-cartoon' : 'B-blocky'}>
           <Composition id={`Family-${st}`} component={FamilySheet} durationInFrames={120} fps={30} width={1920} height={1080} defaultProps={{style: st}} />
-          <Composition id={`Expressions-${st}`} component={ExpressionSheet} durationInFrames={60} fps={30} width={1920} height={1080} defaultProps={{style: st, who: 'humhum'}} />
-          <Composition id={`Poses-${st}`} component={PoseSheet} durationInFrames={120} fps={30} width={1920} height={1080} defaultProps={{style: st, who: 'humhum'}} />
+          <Composition id={`Expressions-${st}`} component={ExpressionSheet} durationInFrames={60} fps={30} width={1920} height={1080} defaultProps={{style: st, who: 'hum'}} />
+          <Composition id={`Poses-${st}`} component={PoseSheet} durationInFrames={120} fps={30} width={1920} height={1080} defaultProps={{style: st, who: 'hum'}} />
         </Folder>
       ))}
+    </Folder>
+    <Folder name="Life">
+      <Composition id="LifeTest" component={LifeTest} durationInFrames={LIFE_TEST_FRAMES} fps={30} width={1920} height={1080} defaultProps={{home: 'sunset' as const, street: 'night' as const}} />
+      <Composition id="HomeTest" component={HomeTest} durationInFrames={LIFE_SCENE} fps={30} width={1920} height={1080} defaultProps={{tod: 'sunset' as const}} />
+      <Composition id="StreetTest" component={StreetTest} durationInFrames={LIFE_SCENE} fps={30} width={1920} height={1080} defaultProps={{tod: 'night' as const}} />
     </Folder>
     <Folder name="Brand">
       <Composition id="Intro" component={Intro} durationInFrames={INTRO_FRAMES} fps={30} width={1920} height={1080} defaultProps={{lang: 'en' as const, art: 'toon' as const}} />
@@ -43,7 +49,7 @@ export const Root: React.FC = () => (
         defaultProps={{title: 'In this town… nobody is allowed to laugh', badge: 'Episode 1'} satisfies LowerThirdProps} />
       <Composition id="BuildTest" component={BuildTest} durationInFrames={BUILD_TEST_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="ThumbnailWord" component={ThumbnailWord} durationInFrames={1} fps={30} width={1280} height={720}
-        defaultProps={{lines: ['NO LAUGHING'], size: 190, wordY: -170, character: {who: 'humhum', expression: 'panic', pose: 'handsUp', height: 560, x: -250}} satisfies ThumbnailWordProps} />
+        defaultProps={{lines: ['NO LAUGHING'], size: 190, wordY: -170, character: {who: 'hum', expression: 'panic', pose: 'handsUp', height: 560, x: -250}} satisfies ThumbnailWordProps} />
     </Folder>
     <Folder name="Kit">
       <Composition id="RevealsDemo" component={RevealsDemo} durationInFrames={REVEALS_DEMO_FRAMES} fps={30} width={1920} height={1080} />

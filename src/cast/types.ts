@@ -48,4 +48,12 @@ export type CharacterProps = {
   flip?: boolean;
   height?: number;
   style?: React.CSSProperties;
+  /** 2.5D head/body turn: -1 (looking to the viewer's left, 3/4 view) … 0 (front) … 1 (right) */
+  turn?: number;
+  /** head tilt in degrees (+ = clockwise) */
+  tilt?: number;
+  /** walk cycle phase in cycles (e.g. frame / 18); undefined = standing */
+  walk?: number;
+  /** key light: x -1 (from the left) … 1 (from the right); strength 0..1; rim = colour of a rim light (street lamp, sunset) */
+  light?: {x?: number; strength?: number; rim?: string};
 };

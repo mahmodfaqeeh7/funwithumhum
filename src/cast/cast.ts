@@ -1,9 +1,9 @@
 import type {CharacterSpec} from './types';
 
-// The Humhum family. Names/Arabic spellings marked [CONFIRM] are proposals until approved.
-export const HUMHUM: CharacterSpec = {
-  id: 'humhum',
-  name: {en: 'Humhum', ar: 'حمحم'}, // [CONFIRM] Arabic spelling
+// The family. Names chosen to be the same in English and Arabic (Hum = حم).
+export const HUM: CharacterSpec = {
+  id: 'hum',
+  name: {en: 'Hum', ar: 'حم'},
   role: 'Main character (teen, ~14)',
   personality: 'A little chubby, funny, lovable and smart. Causes the problem, then solves it with a clever idea.',
   build: 'round',
@@ -19,9 +19,9 @@ export const HUMHUM: CharacterSpec = {
   accent: '#F2B33D',   // tiny mustard cap
 };
 
-export const LULU: CharacterSpec = {
-  id: 'lulu',
-  name: {en: 'Lulu', ar: 'لولو'}, // [CONFIRM]
+export const SARA: CharacterSpec = {
+  id: 'sara',
+  name: {en: 'Sara', ar: 'سارة'},
   role: 'Older sister (~17)',
   personality: 'Sarcastic, sharp, rolls her eyes at his plans — and quietly saves him at the end.',
   build: 'tall',
@@ -39,7 +39,7 @@ export const LULU: CharacterSpec = {
 
 export const DAD: CharacterSpec = {
   id: 'dad',
-  name: {en: 'Baba Hamdi', ar: 'بابا حمدي'}, // [CONFIRM]
+  name: {en: 'Dad (Omar)', ar: 'بابا (عمر)'},
   role: 'Dad',
   personality: 'Gadget lover, buys every new thing, explains it wrong with total confidence.',
   build: 'pear',
@@ -57,7 +57,7 @@ export const DAD: CharacterSpec = {
 
 export const MOM: CharacterSpec = {
   id: 'mom',
-  name: {en: 'Mama Suha', ar: 'ماما سهى'}, // [CONFIRM]
+  name: {en: 'Mom (Lina)', ar: 'ماما (لينا)'},
   role: 'Mom',
   personality: 'Calm, sharp, sees through everything with one raised eyebrow.',
   build: 'tall',
@@ -74,7 +74,7 @@ export const MOM: CharacterSpec = {
 
 export const TETA: CharacterSpec = {
   id: 'teta',
-  name: {en: 'Teta Fofo', ar: 'تيتا فوفو'}, // [CONFIRM]
+  name: {en: 'Teta Maryam', ar: 'تيتا مريم'},
   role: 'Grandma',
   personality: 'Knows the town\'s old stories and its strange rules; tiny, unstoppable.',
   build: 'small',
@@ -90,9 +90,9 @@ export const TETA: CharacterSpec = {
   accent: '#8C5A2B',
 };
 
-export const TUTU: CharacterSpec = {
-  id: 'tutu',
-  name: {en: 'Tutu', ar: 'توتو'}, // [CONFIRM]
+export const MAYA: CharacterSpec = {
+  id: 'maya',
+  name: {en: 'Maya', ar: 'مايا'},
   role: 'Little cousin (~8)',
   personality: 'Copies Humhum\'s worst ideas at the worst moment. Comic chaos.',
   build: 'small',
@@ -108,5 +108,5 @@ export const TUTU: CharacterSpec = {
   accent: '#1D5661',
 };
 
-export const CAST: Record<string, CharacterSpec> = {humhum: HUMHUM, lulu: LULU, dad: DAD, mom: MOM, teta: TETA, tutu: TUTU};
-export const castOf = (who: CharacterSpec | string) => (typeof who === 'string' ? CAST[who] ?? HUMHUM : who);
+export const CAST: Record<string, CharacterSpec> = {hum: HUM, sara: SARA, dad: DAD, mom: MOM, teta: TETA, maya: MAYA};
+export const castOf = (who: CharacterSpec | string) => (typeof who === 'string' ? CAST[who] ?? HUM : who);
