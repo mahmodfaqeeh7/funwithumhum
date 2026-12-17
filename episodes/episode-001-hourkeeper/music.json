@@ -1,0 +1,11 @@
+{
+  "chapters": {},
+  "silence": [],
+  "intro": "curious",
+  "outro": "reflective",
+  "volume": {
+    "underVoice": 0.22,
+    "inPauses": 0.5
+  },
+  "note": "Fill chapters (c0, c1, …) with: curious | mischief | tension | reflective. Silence ≈5% at the twist + the last lines."
+}

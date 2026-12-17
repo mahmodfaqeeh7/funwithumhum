@@ -26,9 +26,12 @@ for (const raw of md.split('\n')) {
   }
   const l = raw.match(/^\*\*\[(c[\dx]+-\d+)\]\*\*\s*(.+)$/);
   if (!l) continue;
-  const [, id, text] = l;
+  const [, id, raw0] = l;
+  const sp = raw0.match(/^\(([A-Z]+)\)\s*/);   // (HUM) text → speaker hum
+  const speaker = sp ? sp[1].toLowerCase() : 'narrator';
+  const text = sp ? raw0.slice(sp[0].length) : raw0;
   const prev = old.get(id);
-  const line = prev && prev.text === text.trim() ? {...prev} : {id, text: text.trim()};
+  const line = prev && prev.text === text.trim() ? {...prev, speaker} : {id, speaker, text: text.trim()};
   delete line.ar;
   last = line;
   const n = String(scenes.length + 1).padStart(2, '0');

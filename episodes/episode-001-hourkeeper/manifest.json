@@ -1,0 +1,1993 @@
+{
+  "id": "episode-001-hourkeeper",
+  "title": "In this town… the Hourkeeper comes at 4 a.m.",
+  "titleAr": "",
+  "style": "toon",
+  "status": "script",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "introAfter": null,
+  "music": null,
+  "script": "script/script.md",
+  "videoPriority": [],
+  "scenes": [
+    {
+      "id": "B01",
+      "version": 1,
+      "status": "script",
+      "chapter": "Cold open",
+      "lines": [
+        {
+          "id": "c0-1",
+          "speaker": "narrator",
+          "text": "It's three fifty-two in the morning. In this town, that's the most dangerous minute of the night.",
+          "ar": {
+            "text": "الساعة تلاتة واتنين وخمسين الفجر. وبهاي الحارة، هاي أخطر دقيقة بالليل كله."
+          }
+        }
+      ],
+      "estSeconds": 6.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Cold open"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B02",
+      "version": 1,
+      "status": "script",
+      "chapter": "Cold open",
+      "lines": [
+        {
+          "id": "c0-2",
+          "speaker": "narrator",
+          "text": "Because at four o'clock… the Hourkeeper comes.",
+          "ar": {
+            "text": "لأنه عالساعة أربعة… بيجي حارس الساعات."
+          }
+        }
+      ],
+      "estSeconds": 2.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Cold open"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B03",
+      "version": 1,
+      "status": "script",
+      "chapter": "Cold open",
+      "lines": [
+        {
+          "id": "c0-3",
+          "speaker": "narrator",
+          "text": "He climbs every building. He stops at every bed. And he looks at one thing only: the sleep-glass.",
+          "ar": {
+            "text": "بيطلع كل عمارة. بوقف عند كل تخت. وبطّلع على إشي واحد بس: ساعة النوم."
+          }
+        }
+      ],
+      "estSeconds": 7.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Cold open"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B04",
+      "version": 1,
+      "status": "script",
+      "chapter": "Cold open",
+      "lines": [
+        {
+          "id": "c0-4",
+          "speaker": "narrator",
+          "text": "If your glass holds less than six hours of sand… by sunrise, your bed is empty.",
+          "ar": {
+            "text": "إذا ساعتك فيها أقل من ست ساعات رمل… عالصبح، تختك بكون فاضي."
+          }
+        }
+      ],
+      "estSeconds": 6.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Cold open"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B05",
+      "version": 1,
+      "status": "script",
+      "chapter": "Cold open",
+      "lines": [
+        {
+          "id": "c0-5",
+          "speaker": "narrator",
+          "text": "Tonight, Hum's glass is empty. Not one grain.",
+          "ar": {
+            "text": "والليلة، ساعة حم فاضية. ولا حبة رمل."
+          }
+        }
+      ],
+      "estSeconds": 3.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Cold open"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B06",
+      "version": 1,
+      "status": "script",
+      "chapter": "Cold open",
+      "lines": [
+        {
+          "id": "c0-6",
+          "speaker": "hum",
+          "text": "Okay. Eight minutes. I can fix this.",
+          "ar": {
+            "text": "ماشي. تمن دقايق. بقدر أصلّحها."
+          }
+        }
+      ],
+      "estSeconds": 2.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Cold open"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B07",
+      "version": 1,
+      "status": "script",
+      "chapter": "Cold open",
+      "lines": [
+        {
+          "id": "c0-7",
+          "speaker": "narrator",
+          "text": "He couldn't. Not alone.",
+          "ar": {
+            "text": "ما قدر. مش لحاله."
+          }
+        }
+      ],
+      "estSeconds": 1.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Cold open"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B08",
+      "version": 1,
+      "status": "script",
+      "chapter": "Cold open",
+      "lines": [
+        {
+          "id": "c0-8",
+          "speaker": "narrator",
+          "text": "Every town has a strange rule. This is the family that keeps breaking them.",
+          "ar": {
+            "text": "كل حارة إلها قانون غريب… وهاي العيلة اللي دايماً بتكسره."
+          }
+        }
+      ],
+      "estSeconds": 5.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Cold open"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B09",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-1",
+          "speaker": "narrator",
+          "text": "Six hours earlier, everything was normal. Well… normal for this town.",
+          "ar": {
+            "text": "قبل ست ساعات، كان كل إشي طبيعي. يعني… طبيعي بالنسبة لهاي الحارة."
+          }
+        }
+      ],
+      "estSeconds": 4.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B10",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-2",
+          "speaker": "narrator",
+          "text": "Every bed has a sleep-glass. It fills with silver sand, one grain at a time, but only while you sleep.",
+          "ar": {
+            "text": "كل تخت إله ساعة نوم. بتعبى رمل فضي، حبة ورا حبة، بس وإنت نايم."
+          }
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B11",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-3",
+          "speaker": "dad",
+          "text": "My uncle laughed at those glasses. One night, he stayed up to watch the stars.",
+          "ar": {
+            "text": "عمّي كان يضحك على هالساعات. وبليلة، سهر يتفرّج عالنجوم."
+          }
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B12",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-4",
+          "speaker": "dad",
+          "text": "In the morning, his bed was made. Perfectly. Like nobody had ever slept in it.",
+          "ar": {
+            "text": "الصبح، لقينا تخته مرتّب. مرتّب تمام. كأنه ولا حدا نام فيه بحياته."
+          }
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B13",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-5",
+          "speaker": "sara",
+          "text": "Dad, you tell that story every time someone yawns.",
+          "ar": {
+            "text": "بابا، إنت بتحكي هالقصة كل ما حدا يتثاوب."
+          }
+        }
+      ],
+      "estSeconds": 3.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B14",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-6",
+          "speaker": "dad",
+          "text": "And nobody in this family has ever been taken. That's why.",
+          "ar": {
+            "text": "وولا واحد بهالعيلة انوخذ. عشان هيك."
+          }
+        }
+      ],
+      "estSeconds": 4.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B15",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-7",
+          "speaker": "narrator",
+          "text": "Hum wasn't listening. Hum had a problem with a date on it.",
+          "ar": {
+            "text": "حم ما كان سامع. حم كان عنده مشكلة… إلها تاريخ."
+          }
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B16",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-8",
+          "speaker": "narrator",
+          "text": "Tomorrow at seven: the scholarship exam for the big school in the city. Last year, he missed it by two points.",
+          "ar": {
+            "text": "بكرا الساعة سبعة: امتحان المنحة للمدرسة الكبيرة بالمدينة. السنة الماضية، راحت عليه بعلامتين."
+          }
+        }
+      ],
+      "estSeconds": 8.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B17",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-9",
+          "speaker": "hum",
+          "text": "Six hours of sleep is six hours of not studying.",
+          "ar": {
+            "text": "ست ساعات نوم… يعني ست ساعات بلا دراسة."
+          }
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B18",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-10",
+          "speaker": "hum",
+          "text": "So I sleep from ten to four. Exactly six. Then I study until seven. Perfect plan.",
+          "ar": {
+            "text": "فبنام من عشرة لأربعة. ست بالزبط. وبعدين بدرس لسبعة. خطة مثالية."
+          }
+        }
+      ],
+      "estSeconds": 6.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B19",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-11",
+          "speaker": "sara",
+          "text": "Your plans are never perfect. Your plans are… loud.",
+          "ar": {
+            "text": "خططك عمرها ما كانت مثالية. خططك… بتعمل دوشة."
+          }
+        }
+      ],
+      "estSeconds": 3.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B20",
+      "version": 1,
+      "status": "script",
+      "chapter": "The rule",
+      "lines": [
+        {
+          "id": "c1-12",
+          "speaker": "narrator",
+          "text": "Sara said it like a joke. But her eyes were red. And Hum didn't notice. Not yet.",
+          "ar": {
+            "text": "سارة حكتها كأنها نكتة. بس عيونها كانت حمرا. وحم ما انتبه. لسا."
+          }
+        }
+      ],
+      "estSeconds": 6.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The rule"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B21",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-1",
+          "speaker": "narrator",
+          "text": "At eleven forty, Hum was still awake. The harder he tried to sleep, the louder the clock got.",
+          "ar": {
+            "text": "الساعة حداعش وأربعين، حم كان لسا صاحي. وكل ما حاول ينام أكتر، صوت الساعة يعلى أكتر."
+          }
+        }
+      ],
+      "estSeconds": 7.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B22",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-2",
+          "speaker": "hum",
+          "text": "One more chapter. Then sleep.",
+          "ar": {
+            "text": "فصل كمان واحد. وبعدين بنام."
+          }
+        }
+      ],
+      "estSeconds": 2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B23",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-3",
+          "speaker": "narrator",
+          "text": "One more chapter became five.",
+          "ar": {
+            "text": "الفصل الواحد صار خمسة."
+          }
+        }
+      ],
+      "estSeconds": 2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B24",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-4",
+          "speaker": "narrator",
+          "text": "At two fifteen, he went to get water. And on the way, he passed Sara's room.",
+          "ar": {
+            "text": "الساعة تنتين وربع، قام يشرب مي. وبطريقه، مرق من جنب غرفة سارة."
+          }
+        }
+      ],
+      "estSeconds": 6.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B25",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-5",
+          "speaker": "narrator",
+          "text": "Her bed was empty. And her sleep-glass was empty too. Three nights in a row. Not one grain.",
+          "ar": {
+            "text": "تختها كان فاضي. وساعة نومها كمان فاضية. تلات ليالي ورا بعض. ولا حبة."
+          }
+        }
+      ],
+      "estSeconds": 7.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B26",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-6",
+          "speaker": "hum",
+          "text": "Sara? …Sara!",
+          "ar": {
+            "text": "سارة؟ …سارة!"
+          }
+        }
+      ],
+      "estSeconds": 0.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B27",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-7",
+          "speaker": "narrator",
+          "text": "On her desk: a bakery apron. And an envelope that said: \"Hum's exam fee. Paid.\"",
+          "ar": {
+            "text": "على مكتبها: مريول مخبز. وظرف مكتوب عليه: \"رسوم امتحان حم. مدفوعة.\""
+          }
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B28",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-8",
+          "speaker": "hum",
+          "text": "She's been working nights… for me.",
+          "ar": {
+            "text": "كانت تشتغل بالليل… عشاني."
+          }
+        }
+      ],
+      "estSeconds": 2.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B29",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-9",
+          "speaker": "narrator",
+          "text": "Three nights without sleep. And at four, it wouldn't matter where she was. The Hourkeeper always finds the glass.",
+          "ar": {
+            "text": "تلات ليالي بلا نوم. وعالأربعة، ما بتفرق وين ما كانت. حارس الساعات دايماً بلاقي الساعة."
+          }
+        }
+      ],
+      "estSeconds": 7.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B30",
+      "version": 1,
+      "status": "script",
+      "chapter": "Empty glasses",
+      "lines": [
+        {
+          "id": "c2-10",
+          "speaker": "narrator",
+          "text": "If you've ever done something stupid for someone you love, you're in the right place. Subscribe, because what Hum did next was worse.",
+          "ar": {
+            "text": "إذا عمرك عملت إشي أهبل عشان حدا بتحبه، إنت بالمكان الصح. اشترك، لأنه اللي عمله حم بعدها كان أسوأ."
+          }
+        }
+      ],
+      "estSeconds": 9.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Empty glasses"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B31",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-1",
+          "speaker": "narrator",
+          "text": "In this town, nobody walks outside after midnight. The streets belong to someone else.",
+          "ar": {
+            "text": "بهاي الحارة، ولا حدا بيمشي برّا بعد نص الليل. الشوارع إلها صاحب تاني."
+          }
+        }
+      ],
+      "estSeconds": 5.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B32",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-2",
+          "speaker": "narrator",
+          "text": "Hum ran anyway. Hood up. Past dark windows, toward the only light still on: the bakery on the corner.",
+          "ar": {
+            "text": "حم ركض ولا همّه. الكبّوت على راسه. من جنب شبابيك معتمة، لآخر ضو لسا شاعل: المخبز عالزاوية."
+          }
+        }
+      ],
+      "estSeconds": 7.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B33",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-3",
+          "speaker": "narrator",
+          "text": "Then he heard it. Slow footsteps. Heavy. Three streets away. Then two.",
+          "ar": {
+            "text": "وبعدين سمعه. خطوات بطيئة. تقيلة. على بعد تلات شوارع. بعدين شارعين."
+          }
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B34",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-4",
+          "speaker": "hum",
+          "text": "Not yet. It's not four yet…",
+          "ar": {
+            "text": "لسا. لسا مش أربعة…"
+          }
+        }
+      ],
+      "estSeconds": 2.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B35",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-5",
+          "speaker": "narrator",
+          "text": "The Hourkeeper was early tonight. Checking the streets first.",
+          "ar": {
+            "text": "حارس الساعات إجا بكير الليلة. عم يفحص الشوارع أول."
+          }
+        }
+      ],
+      "estSeconds": 3.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B36",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-6",
+          "speaker": "narrator",
+          "text": "Hum hid behind the bread carts. The footsteps stopped. Right beside him.",
+          "ar": {
+            "text": "حم تخبّى ورا عربايات الخبز. الخطوات وقفت. جنبه بالزبط."
+          }
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B37",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-7",
+          "speaker": "narrator",
+          "text": "Something tall stood there, counting under its breath. Then it moved on.",
+          "ar": {
+            "text": "إشي طويل وقف هناك، عم يعدّ بصوت واطي. وبعدين كمّل."
+          }
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B38",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-8",
+          "speaker": "sara",
+          "text": "Hum?! What are you doing out here?",
+          "ar": {
+            "text": "حم؟! شو بتعمل هون برّا؟"
+          }
+        }
+      ],
+      "estSeconds": 2.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B39",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-9",
+          "speaker": "hum",
+          "text": "What am I doing? You haven't slept in three nights!",
+          "ar": {
+            "text": "شو بعمل أنا؟ إنتِ إلك تلات ليالي ما نمتي!"
+          }
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B40",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-10",
+          "speaker": "sara",
+          "text": "Someone had to pay for your exam. Dad's shop barely makes enough. Just go home.",
+          "ar": {
+            "text": "كان لازم حدا يدفع امتحانك. محل بابا بالكاد بجيب. روّح عالبيت."
+          }
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B41",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-11",
+          "speaker": "hum",
+          "text": "Your glass is empty, Sara. At four, it's you he takes.",
+          "ar": {
+            "text": "ساعتك فاضية يا سارة. عالأربعة، إنتِ اللي رح ياخدك."
+          }
+        }
+      ],
+      "estSeconds": 4.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B42",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-12",
+          "speaker": "narrator",
+          "text": "Sara looked at the clock on the bakery wall. Three thirty-one.",
+          "ar": {
+            "text": "سارة طلّعت على ساعة الحيط بالمخبز. تلاتة وواحد وتلاتين."
+          }
+        }
+      ],
+      "estSeconds": 4.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B43",
+      "version": 1,
+      "status": "script",
+      "chapter": "The streets after midnight",
+      "lines": [
+        {
+          "id": "c3-13",
+          "speaker": "sara",
+          "text": "Then we have twenty-nine minutes.",
+          "ar": {
+            "text": "يعني معنا تسعة وعشرين دقيقة."
+          }
+        }
+      ],
+      "estSeconds": 2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The streets after midnight"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B44",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-1",
+          "speaker": "narrator",
+          "text": "They got home at three forty-six. Sara's glass: empty. Hum's glass: empty. You can't sleep six hours in fourteen minutes.",
+          "ar": {
+            "text": "وصلوا البيت الساعة تلاتة وستة وأربعين. ساعة سارة: فاضية. ساعة حم: فاضية. وما في حدا بينام ست ساعات بأربعطعش دقيقة."
+          }
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B45",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-2",
+          "speaker": "narrator",
+          "text": "Hum stared at the glasses. And then he heard Dad's voice in his head: he looks at one thing only.",
+          "ar": {
+            "text": "حم ضل يبحلق بالساعات. وبعدين سمع صوت أبوه براسه: بطّلع على إشي واحد بس."
+          }
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B46",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-3",
+          "speaker": "hum",
+          "text": "He doesn't check us. He checks the sand.",
+          "ar": {
+            "text": "هو ما بفحصنا إحنا. بفحص الرمل."
+          }
+        }
+      ],
+      "estSeconds": 3.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B47",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-4",
+          "speaker": "sara",
+          "text": "So?",
+          "ar": {
+            "text": "وبعدين؟"
+          }
+        }
+      ],
+      "estSeconds": 0.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B48",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-5",
+          "speaker": "hum",
+          "text": "So sand can move.",
+          "ar": {
+            "text": "يعني الرمل بيتحرّك."
+          }
+        }
+      ],
+      "estSeconds": 1.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B49",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-6",
+          "speaker": "narrator",
+          "text": "Maya, the little cousin sleeping over: twelve hours. Dad: nine. Mom: eight. Teta: seven.",
+          "ar": {
+            "text": "مايا، بنت عمّهم النايمة عندهم: اتناعش ساعة. بابا: تسعة. ماما: تمانية. تيتا: سبعة."
+          }
+        }
+      ],
+      "estSeconds": 5.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B50",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-7",
+          "speaker": "hum",
+          "text": "Thirty-six hours. Six of us. Six hours each. It's exactly enough. Not one grain extra.",
+          "ar": {
+            "text": "ستة وتلاتين ساعة. إحنا ستة. ست ساعات لكل واحد. بتكفي بالزبط. ولا حبة زيادة."
+          }
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B51",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-8",
+          "speaker": "sara",
+          "text": "Exactly? Hum… your hands are shaking.",
+          "ar": {
+            "text": "بالزبط؟ حم… إيديك بترجف."
+          }
+        }
+      ],
+      "estSeconds": 2.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B52",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-9",
+          "speaker": "narrator",
+          "text": "They poured. Grain by grain. Maya's glass down to six. Dad's. Mom's. Teta's.",
+          "ar": {
+            "text": "صاروا يصبّوا. حبة حبة. ساعة مايا نزلت لست. ساعة بابا. ساعة ماما. ساعة تيتا."
+          }
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B53",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-10",
+          "speaker": "narrator",
+          "text": "Three fifty-seven. Sara's glass: six hours. Full.",
+          "ar": {
+            "text": "تلاتة وسبعة وخمسين. ساعة سارة: ست ساعات. فُلّ."
+          }
+        }
+      ],
+      "estSeconds": 2.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B54",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-11",
+          "speaker": "narrator",
+          "text": "Then the footsteps reached their building.",
+          "ar": {
+            "text": "وبعدين الخطوات وصلت عمارتهم."
+          }
+        }
+      ],
+      "estSeconds": 2.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B55",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-12",
+          "speaker": "narrator",
+          "text": "Hum's hand slipped. A thin line of sand spilled on the floor.",
+          "ar": {
+            "text": "إيد حم زلقت. خيط رفيع من الرمل انكبّ عالأرض."
+          }
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B56",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-13",
+          "speaker": "hum",
+          "text": "No. No, no, no…",
+          "ar": {
+            "text": "لا. لا، لا، لا…"
+          }
+        }
+      ],
+      "estSeconds": 1.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B57",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-14",
+          "speaker": "narrator",
+          "text": "Five hours and fifty-nine minutes. One minute short.",
+          "ar": {
+            "text": "خمس ساعات وتسعة وخمسين دقيقة. ناقصها دقيقة."
+          }
+        }
+      ],
+      "estSeconds": 3.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B58",
+      "version": 1,
+      "status": "script",
+      "chapter": "Thirty-six hours",
+      "lines": [
+        {
+          "id": "c4-15",
+          "speaker": "narrator",
+          "text": "The door handle turned.",
+          "ar": {
+            "text": "ومسكة الباب… لفّت."
+          }
+        }
+      ],
+      "estSeconds": 1.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Thirty-six hours"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B59",
+      "version": 1,
+      "status": "script",
+      "chapter": "The last grain",
+      "lines": [
+        {
+          "id": "c5-1",
+          "speaker": "narrator",
+          "text": "The Hourkeeper stepped inside. Taller than the ceiling should allow. It didn't look at faces. Only at glasses.",
+          "ar": {
+            "text": "حارس الساعات فات جوّا. أطول من السقف. ما طلّع على ولا وجه. بس عالساعات."
+          }
+        }
+      ],
+      "estSeconds": 7.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The last grain"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B60",
+      "version": 1,
+      "status": "script",
+      "chapter": "The last grain",
+      "lines": [
+        {
+          "id": "c5-2",
+          "speaker": "narrator",
+          "text": "Maya: six. Dad: six. Mom: six. Teta: six. Sara: six.",
+          "ar": {
+            "text": "مايا: ستة. بابا: ستة. ماما: ستة. تيتا: ستة. سارة: ستة."
+          }
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The last grain"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B61",
+      "version": 1,
+      "status": "script",
+      "chapter": "The last grain",
+      "lines": [
+        {
+          "id": "c5-3",
+          "speaker": "narrator",
+          "text": "It stopped at Hum's bed.",
+          "ar": {
+            "text": "ووقف عند تخت حم."
+          }
+        }
+      ],
+      "estSeconds": 2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The last grain"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B62",
+      "version": 1,
+      "status": "script",
+      "chapter": "The last grain",
+      "lines": [
+        {
+          "id": "c5-4",
+          "speaker": "narrator",
+          "text": "Hum lay there with his eyes shut, pretending. But in this town, you can't pretend to sleep. The glass knows.",
+          "ar": {
+            "text": "حم كان ممدّد وعيونه مسكّرة، عم يمثّل. بس بهاي الحارة، ما بتقدر تمثّل إنك نايم. الساعة بتعرف."
+          }
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The last grain"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B63",
+      "version": 1,
+      "status": "script",
+      "chapter": "The last grain",
+      "lines": [
+        {
+          "id": "c5-5",
+          "speaker": "narrator",
+          "text": "And then something happened that Hum didn't plan. He'd been awake for twenty-two hours. His body simply… gave up.",
+          "ar": {
+            "text": "وبعدين صار إشي حم ما خطّطله. كان صاحي اتنين وعشرين ساعة. وجسمه ببساطة… استسلم."
+          }
+        }
+      ],
+      "estSeconds": 7.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The last grain"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B64",
+      "version": 1,
+      "status": "script",
+      "chapter": "The last grain",
+      "lines": [
+        {
+          "id": "c5-6",
+          "speaker": "narrator",
+          "text": "He fell asleep. Really asleep. For one minute.",
+          "ar": {
+            "text": "نام. نام عن جد. دقيقة وحدة."
+          }
+        }
+      ],
+      "estSeconds": 3.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The last grain"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B65",
+      "version": 1,
+      "status": "script",
+      "chapter": "The last grain",
+      "lines": [
+        {
+          "id": "c5-7",
+          "speaker": "narrator",
+          "text": "And one grain of silver sand fell into his glass.",
+          "ar": {
+            "text": "وحبة رمل فضي وحدة… وقعت بساعته."
+          }
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The last grain"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B66",
+      "version": 1,
+      "status": "script",
+      "chapter": "The last grain",
+      "lines": [
+        {
+          "id": "c5-8",
+          "speaker": "narrator",
+          "text": "Six hours. The Hourkeeper turned around. And walked away.",
+          "ar": {
+            "text": "ست ساعات. حارس الساعات لفّ. ومشي."
+          }
+        }
+      ],
+      "estSeconds": 3.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "The last grain"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B67",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-1",
+          "speaker": "narrator",
+          "text": "At seven, Hum walked into the exam hall on one hour of sleep.",
+          "ar": {
+            "text": "الساعة سبعة، حم فات قاعة الامتحان على ساعة نوم وحدة."
+          }
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B68",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-2",
+          "speaker": "narrator",
+          "text": "He remembered almost nothing he'd studied at two in the morning. Because sleep is when your brain saves what you learned.",
+          "ar": {
+            "text": "ما تذكّر تقريباً ولا إشي من اللي درسه الساعة تنتين بالليل. لأنه النوم هو الوقت اللي مخّك بيحفظ فيه اللي تعلّمته."
+          }
+        }
+      ],
+      "estSeconds": 8.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B69",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-3",
+          "speaker": "narrator",
+          "text": "He passed anyway. By one point.",
+          "ar": {
+            "text": "ونجح. بعلامة وحدة."
+          }
+        }
+      ],
+      "estSeconds": 2.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B70",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-4",
+          "speaker": "sara",
+          "text": "One point. You almost got taken for one point.",
+          "ar": {
+            "text": "علامة وحدة. كنت رح تنوخذ عشان علامة وحدة."
+          }
+        }
+      ],
+      "estSeconds": 3.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B71",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-5",
+          "speaker": "hum",
+          "text": "You almost got taken for my exam fee.",
+          "ar": {
+            "text": "وإنتِ كنتِ رح تنوخذي عشان رسوم امتحاني."
+          }
+        }
+      ],
+      "estSeconds": 3.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B72",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-6",
+          "speaker": "sara",
+          "text": "…Fair.",
+          "ar": {
+            "text": "…صح."
+          }
+        }
+      ],
+      "estSeconds": 0.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B73",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-7",
+          "speaker": "narrator",
+          "text": "That night, for the first time in a week, every glass in their home filled all the way up.",
+          "ar": {
+            "text": "هديك الليلة، لأول مرة من أسبوع، كل ساعة ببيتهم تعبّت للآخر."
+          }
+        }
+      ],
+      "estSeconds": 7.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B74",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-8",
+          "speaker": "narrator",
+          "text": "By the way, real teenagers need eight to ten hours of sleep. Here, six keeps you alive. Everywhere else, it just keeps you tired.",
+          "ar": {
+            "text": "وعلى فكرة، المراهقين بالحقيقة بحتاجوا من تمن لعشر ساعات نوم. هون، الست ساعات بتخلّيك عايش. بأي مكان تاني، بتخلّيك تعبان وبس."
+          }
+        }
+      ],
+      "estSeconds": 9.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B75",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-9",
+          "speaker": "hum",
+          "text": "So… how many hours did you sleep last night? Be honest. The glass knows.",
+          "ar": {
+            "text": "طيب… إنت قديش نمت مبارح؟ احكي الصدق. الساعة بتعرف."
+          }
+        }
+      ],
+      "estSeconds": 5.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B76",
+      "version": 1,
+      "status": "script",
+      "chapter": "Seven o'clock",
+      "lines": [
+        {
+          "id": "c6-10",
+          "speaker": "narrator",
+          "text": "Subscribe. Tonight, the Hourkeeper is checking your street.",
+          "ar": {
+            "text": "اشترك. الليلة، حارس الساعات عم يفحص شارعكم."
+          }
+        }
+      ],
+      "estSeconds": 3.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "Seven o'clock"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    }
+  ],
+  "shorts": []
+}

@@ -1,12 +1,19 @@
 {
-  "current": null,
+  "current": "episode-001-hourkeeper",
   "episodes": [
     {
       "id": "solo-001-lights",
       "comp": "Solo001",
       "out": "out/solo/solo-001-lights/short.mp4",
-      "title": "In this town\u2026 lies turn the lights off",
+      "title": "In this town… lies turn the lights off",
       "solo": true,
+      "style": "toon"
+    },
+    {
+      "id": "episode-001-hourkeeper",
+      "comp": "E001",
+      "out": "out/episode-001.mp4",
+      "title": "In this town… the Hourkeeper comes at 4 a.m.",
       "style": "toon"
     }
   ]
