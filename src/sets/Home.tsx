@@ -30,7 +30,7 @@ export const HomeRoom: React.FC<{tod: TOD; camX?: number; lamp?: boolean; childr
 
   return (
     <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
-      <svg width={1920} height={1080} style={{position: 'absolute', overflow: 'visible'}}>
+      <svg width={1920} height={1080} style={{position: 'absolute'}}>
         <defs>
           <radialGradient id="lampglow"><stop offset="0" stopColor="#FFD58A" stopOpacity="0.75" /><stop offset="1" stopColor="#FFD58A" stopOpacity="0" /></radialGradient>
           <linearGradient id="winsky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor={sky.top} /><stop offset="1" stopColor={sky.bottom} /></linearGradient>
@@ -106,13 +106,13 @@ export const HomeRoom: React.FC<{tod: TOD; camX?: number; lamp?: boolean; childr
           <path d="M -60 380 L 60 380 L 40 300 L -40 300 Z" fill={lampOn ? '#FFE3A6' : lit('#F2B33D', tod)} stroke={INK} strokeWidth={4} />
         </g>
       </svg>
-      {lampOn && <div style={{position: 'absolute', left: vpx + 470 - 500, top: 340 - 500, width: 1000, height: 1000, background: 'radial-gradient(circle, rgba(255,213,138,.55), rgba(255,213,138,0) 60%)', mixBlendMode: 'screen'}} />}
+      {lampOn && <div style={{position: 'absolute', left: vpx + 470 - 500, top: 340 - 500, width: 1000, height: 1000, background: 'radial-gradient(circle, rgba(255,213,138,.32), rgba(255,213,138,0) 60%)'}} />}
       {children}
       {/* time-of-day grade: night dims everything except around the lamp */}
       {night && (
         <AbsoluteFill style={{pointerEvents: 'none', background: `radial-gradient(circle at ${vpx + 470}px 340px, rgba(8,24,34,0) 0, rgba(8,24,34,${lampOn ? 0.15 : 0.45}) 420px, rgba(8,24,34,${lampOn ? 0.5 : 0.62}) 1100px)`}} />
       )}
-      {tod === 'sunset' && <AbsoluteFill style={{pointerEvents: 'none', background: 'linear-gradient(100deg, rgba(240,138,75,0) 40%, rgba(240,138,75,.16))', mixBlendMode: 'multiply'}} />}
+      {tod === 'sunset' && <AbsoluteFill style={{pointerEvents: 'none', background: 'linear-gradient(100deg, rgba(240,138,75,0) 40%, rgba(240,138,75,.12))'}} />}
       <AbsoluteFill style={{pointerEvents: 'none', background: 'radial-gradient(ellipse 80% 75% at 50% 45%, transparent 55%, rgba(0,0,0,.3))'}} />
     </AbsoluteFill>
   );

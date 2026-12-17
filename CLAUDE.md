@@ -73,4 +73,5 @@ npm run render -- --lang=ar                   # Arabic audio track → out/episo
 npm run patch · npm run shorts · npm run solo -- --id=<id> · npm run exports · npm run credits
 ```
 Always give him the exact commands and say what to download/upload. Render check before delivering: look at stills yourself; fix overlaps/cut words.
-In this cloud workspace Chrome is at `/usr/bin/google-chrome` → add `--browser-executable=/usr/bin/google-chrome` to remotion commands here.
+In this cloud workspace use the headless shell: `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`. **Not** `/usr/bin/google-chrome` — full Chrome randomly renders broken tiled frames. After every render, scan for broken frames: `ffmpeg -i <video> -vf "select='gt(scene,0.25)',showinfo" -f null - 2>&1 | grep pts_time` → only real cuts may appear.
+Avoid CSS `mix-blend-mode` and big SVG blur filters in sets (heavy compositing).

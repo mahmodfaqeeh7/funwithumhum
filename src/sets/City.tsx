@@ -154,14 +154,14 @@ export const CityStreet: React.FC<{tod: TOD; camX: number; children?: React.Reac
   return (
     <AbsoluteFill>
       <Sky tod={tod} camX={camX} />
-      <svg width={1920} height={1080} style={{position: 'absolute', overflow: 'visible'}}>
+      <svg width={1920} height={1080} style={{position: 'absolute'}}>
         <defs>
           <linearGradient id="ao" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.28" /></linearGradient>
           <linearGradient id="cone" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#FFE3A0" stopOpacity="0.5" /><stop offset="1" stopColor="#FFE3A0" stopOpacity="0" /></linearGradient>
           <filter id="farblur"><feGaussianBlur stdDeviation="1.6" /></filter>
         </defs>
         {/* far towers: hazy, simple, slow */}
-        <g filter="url(#farblur)" opacity={0.9}>
+        <g opacity={0.9}>
           {FAR.map((b) => {
             const p = 0.32, xl = 960 + (b.x - camX * 0.18) * p, w = b.w * p, top = 760 - b.h * p;
             if (xl > 2000 || xl + w < -100) return null;
@@ -195,7 +195,7 @@ export const CityStreet: React.FC<{tod: TOD; camX: number; children?: React.Reac
       </svg>
       {children}
       {/* time-of-day grade over everything (characters included) */}
-      <AbsoluteFill style={{background: k.ambient, opacity: k.ambientA * 0.5, mixBlendMode: 'multiply', pointerEvents: 'none'}} />
+      <AbsoluteFill style={{background: k.ambient, opacity: k.ambientA * 0.35, pointerEvents: 'none'}} />
       <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 70% at 50% 45%, transparent 55%, rgba(0,0,0,.28))', pointerEvents: 'none'}} />
     </AbsoluteFill>
   );
