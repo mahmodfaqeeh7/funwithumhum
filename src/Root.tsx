@@ -15,6 +15,8 @@ import {BubbleDemo, BUBBLE_DEMO_FRAMES} from './board/BubbleDemo';
 import {RevealsDemo, REVEALS_DEMO_FRAMES} from './board/RevealsDemo';
 import {ExpressionSheet, FamilySheet, PoseSheet} from './cast/CastSheet';
 import {BuildTest, BUILD_TEST_FRAMES} from './BuildTest';
+import {LightsShort, SOLO001} from './stories/LightsShort';
+import {soloTimeline} from './board/solo';
 import {HomeTest, LIFE_SCENE, LIFE_TEST_FRAMES, LifeTest, StreetTest} from './LifeTest';
 
 loadBrandFonts();
@@ -36,6 +38,11 @@ export const Root: React.FC = () => (
           <Composition id={`Poses-${st}`} component={PoseSheet} durationInFrames={120} fps={30} width={1920} height={1080} defaultProps={{style: st, who: 'hum'}} />
         </Folder>
       ))}
+    </Folder>
+    <Folder name="Solo">
+      <Composition id="Solo001" component={LightsShort} fps={30} width={1080} height={1920} durationInFrames={300}
+        defaultProps={{manifest: SOLO001, lang: 'en' as const}}
+        calculateMetadata={({props}) => ({durationInFrames: soloTimeline((props.manifest as Manifest | undefined) ?? SOLO001).totalFrames})} />
     </Folder>
     <Folder name="Life">
       <Composition id="LifeTest" component={LifeTest} durationInFrames={LIFE_TEST_FRAMES} fps={30} width={1920} height={1080} defaultProps={{home: 'sunset' as const, street: 'night' as const}} />

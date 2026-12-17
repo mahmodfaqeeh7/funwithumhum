@@ -1,0 +1,366 @@
+{
+  "id": "solo-001-lights",
+  "title": "In this town… lies turn the lights off",
+  "titleAr": "بهاي الحارة… الكذب بطفّي الضو",
+  "style": "toon",
+  "status": "storyboard",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "noIntro": true,
+  "music": null,
+  "script": "script/script.md",
+  "scenes": [
+    {
+      "id": "B01",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c0-1",
+          "speaker": "narrator",
+          "text": "In this town, your lights only stay on if nobody at home tells a lie.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "بهاي الحارة، ضو بيتك بضل شاعل… بس إذا ما حدا بالبيت كذب."
+          }
+        }
+      ],
+      "estSeconds": 6.0,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B02",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c0-2",
+          "speaker": "narrator",
+          "text": "Tonight, one window on the top floor is flickering.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "والليلة، في شبّاك بالطابق الأخير… عم يرجف."
+          }
+        }
+      ],
+      "estSeconds": 3.6,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B03",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c1-1",
+          "speaker": "dad",
+          "text": "Hum, did you finish your homework?",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "حم، خلّصت واجباتك؟"
+          }
+        }
+      ],
+      "estSeconds": 2.4,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B04",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c1-2",
+          "speaker": "hum",
+          "text": "Totally. Every single page.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "أكيد. كل صفحة."
+          }
+        }
+      ],
+      "estSeconds": 1.6,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B05",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c1-3",
+          "speaker": "sara",
+          "text": "Then why is the lamp blinking like it's scared of you?",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "طيب ليش اللمبة بترمش… كأنها خايفة منك؟"
+          }
+        }
+      ],
+      "estSeconds": 4.4,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B06",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c1-4",
+          "speaker": "hum",
+          "text": "Bad wiring! Old building! Probably Teta's fault!",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "الكهربا خربانة! العمارة قديمة! أكيد تيتا!"
+          }
+        }
+      ],
+      "estSeconds": 2.8,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B07",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c1-5",
+          "speaker": "narrator",
+          "text": "Click. The whole room went dark.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "تِك. الغرفة كلها عتّمت."
+          }
+        }
+      ],
+      "estSeconds": 2.4,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B08",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c1-6",
+          "speaker": "mom",
+          "text": "Hum… the whole building can see us.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "حم… العمارة كلها شايفتنا."
+          }
+        }
+      ],
+      "estSeconds": 2.8,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B09",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c2-1",
+          "speaker": "narrator",
+          "text": "Then Hum had an idea. If lies turn the lights off… truths should turn them up.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "وهون إجت لحم فكرة. إذا الكذب بطفّي الضو… الصدق لازم يعلّيه."
+          }
+        }
+      ],
+      "estSeconds": 6.4,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B10",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c2-2",
+          "speaker": "hum",
+          "text": "Truth round! I didn't do it. I watched cat videos for three hours.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "جولة صراحة! ما عملته. قعدت أتفرج على فيديوهات قطط تلات ساعات."
+          }
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B11",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c2-3",
+          "speaker": "sara",
+          "text": "Fine. I ate your chocolate.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "ماشي. أنا اللي أكلت الشوكولاتة تبعتك."
+          }
+        }
+      ],
+      "estSeconds": 2.0,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B12",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c2-4",
+          "speaker": "dad",
+          "text": "And I never fixed the wiring.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "وأنا… عمري ما صلّحت الكهربا."
+          }
+        }
+      ],
+      "estSeconds": 2.4,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B13",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c3-1",
+          "speaker": "narrator",
+          "text": "That night, their window was the brightest in town.",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "وهديك الليلة، شبّاكهم كان أضوى شبّاك بالحارة."
+          }
+        }
+      ],
+      "estSeconds": 3.6,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    },
+    {
+      "id": "B14",
+      "version": 1,
+      "status": "script",
+      "chapter": "Lights",
+      "lines": [
+        {
+          "id": "c3-2",
+          "speaker": "narrator",
+          "text": "Would your home stay lit? Because in this town…",
+          "audio": null,
+          "words": null,
+          "ar": {
+            "text": "بيتكم كان رح يضل ضاوي؟ لأنه بهاي الحارة…"
+          }
+        }
+      ],
+      "estSeconds": 3.6,
+      "visual": {
+        "type": "remotion",
+        "component": "LightsShort"
+      },
+      "transition": "none",
+      "history": []
+    }
+  ],
+  "shorts": []
+}

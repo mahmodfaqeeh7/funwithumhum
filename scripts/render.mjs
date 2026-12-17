@@ -4,7 +4,7 @@
 //        npm run render -- --episode=episode-002-x
 import fs from 'node:fs';
 import {pickEpisode} from './lib/episode.mjs';
-import {npx} from './lib/audio.mjs';
+import {npx, propsFile} from './lib/audio.mjs';
 
 const ep = pickEpisode();
 const lang = process.argv.find((a) => a.startsWith('--lang='))?.split('=')[1] ?? 'en';
@@ -12,7 +12,7 @@ const t0 = Date.now();
 if (lang !== 'en') {
   const out = ep.out.replace(/\.mp4$/, `.${lang}.m4a`);
   console.log(`🎧 Rendering ${ep.id} ${lang} audio track → ${out}`);
-  const r = npx(['remotion', 'render', 'src/index.ts', ep.comp, out, '--codec=aac', `--props=${JSON.stringify({lang})}`]);
+  const r = npx(['remotion', 'render', 'src/index.ts', ep.comp, out, '--codec=aac', propsFile({lang})]);
   if (r.status !== 0) process.exit(r.status ?? 1);
   console.log(`\n✅ ${out} in ${((Date.now() - t0) / 60000).toFixed(1)} min`);
   process.exit(0);

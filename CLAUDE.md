@@ -42,6 +42,7 @@ The golden rules and `docs/PLAYBOOK.md` win when a skill disagrees.
 Warm sunset: deep teal `#123C44` / teal `#1D5661` (nights, panels) · cream `#FFF4E2` (days, text on dark) · mustard `#F2B33D` (accent, arrows) · **tomato `#E8503A` = one thing per frame** · sand `#C9B79C` · ink `#2B1D1A` · Humhum's hoodie `#FF8A1F` (only him).
 Fonts: Fredoka 600/700 (EN display), Nunito (EN body), Baloo Bhaijaan 2 (AR), Lalezar (AR thumbnails).
 Cast (`src/cast/`): **Hum (حم)** — the main character; Sara (سارة, older sister), Dad Omar (عمر), Mom Lina (لينا), Teta Maryam (مريم), Maya (مايا, little cousin). Names must read the same in English and Arabic. Two styles: **A toon** / **B blocky**, alternating per episode.
+Voices: one per character, the SAME voice in EN and AR (`config/voice.json → cast`, Jordanian library voices, see `docs/VOICES.md`); dialogue voiced line by line with `eleven_multilingual_v2` (~1 credit/char). Hum's voice is temporary until a Voice Design teen boy is made.
 Sets (`src/sets/`): `CityStreet` (tall Amman-style buildings in one-point perspective with parallax, lamps, roof tanks), `HomeRoom` (living room in perspective) — both take `tod: day | sunset | night`. Characters are 2.5D: `turn`, `tilt`, `walk`, `talk`, `light`. Test: composition `LifeTest`.
 
 ## Pipeline
@@ -70,7 +71,10 @@ npm run voice:chapters -- --chapters=all              # English track
 npm run voice:chapters -- --chapters=all --lang=ar    # Arabic track (after English)
 npm run render                                # English video  → out/episode-NNN.mp4
 npm run render -- --lang=ar                   # Arabic audio track → out/episode-NNN.ar.m4a
-npm run patch · npm run shorts · npm run solo -- --id=<id> · npm run exports · npm run credits
+npm run solo -- --id=<id>                     # story Short: voices every line in its character's voice → renders (EN)
+npm run solo -- --id=<id> --lang=ar           # Arabic version (after EN)
+npm run voice:lines -- --episode=<id> [--lang=ar] [--lines=c1-2]   # dialogue voicing only
+npm run patch · npm run shorts · npm run exports · npm run credits
 ```
 Always give him the exact commands and say what to download/upload. Render check before delivering: look at stills yourself; fix overlaps/cut words.
 In this cloud workspace use the headless shell: `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`. **Not** `/usr/bin/google-chrome` — full Chrome randomly renders broken tiled frames. After every render, scan for broken frames: `ffmpeg -i <video> -vf "select='gt(scene,0.25)',showinfo" -f null - 2>&1 | grep pts_time` → only real cuts may appear.

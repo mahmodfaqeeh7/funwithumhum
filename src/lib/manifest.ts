@@ -9,6 +9,8 @@ export type Visual =
 export type Line = {
   id: string;
   text: string;
+  /** who says it (config/voice.json → cast): narrator | hum | sara | dad | mom | extra */
+  speaker?: string;
   /** path under public/, e.g. episodes/episode-001-theranos/audio/c0-1_v1.mp3 */
   audio: {file: string; durationMs: number} | null;
   /** word timings relative to the start of this line */

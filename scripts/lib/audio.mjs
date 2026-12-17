@@ -1,4 +1,5 @@
 // Cross-platform (Windows/Mac/Linux) audio helpers — no shell needed.
+import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
 
 export function lufs(file) {
@@ -10,3 +11,11 @@ export function lufs(file) {
 
 /** Run npx (npx.cmd on Windows needs a shell). */
 export const npx = (args, opts = {}) => spawnSync('npx', args, {stdio: 'inherit', shell: process.platform === 'win32', ...opts});
+
+/** Props for remotion via a temp JSON file (inline JSON breaks in the Windows shell). */
+export const propsFile = (obj) => {
+  fs.mkdirSync('tmp', {recursive: true});
+  const f = `tmp/props-${Object.values(obj).join('-')}.json`;
+  fs.writeFileSync(f, JSON.stringify(obj));
+  return `--props=${f}`;
+};

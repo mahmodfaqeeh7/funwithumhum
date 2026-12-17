@@ -1,4 +1,13 @@
 {
   "current": null,
-  "episodes": []
+  "episodes": [
+    {
+      "id": "solo-001-lights",
+      "comp": "Solo001",
+      "out": "out/solo/solo-001-lights/short.mp4",
+      "title": "In this town\u2026 lies turn the lights off",
+      "solo": true,
+      "style": "toon"
+    }
+  ]
 }

@@ -35,7 +35,8 @@ const quad = (a: Pt, b: Pt, c: Pt, dd: Pt) => `M ${a[0]} ${a[1]} L ${b[0]} ${b[1
 const lerp = (a: Pt, b: Pt, t: number): Pt => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 
 /** One building: box in perspective, windows on the front AND the side face, shop floor, Amman-style roof tanks. */
-const Building: React.FC<{b: B; camX: number; p: number; base: number; tod: TOD; detail: number; f: number}> = ({b, camX, p, base, tod, detail, f}) => {
+type Special = {floor: number; col: number; level: number};
+const Building: React.FC<{b: B; camX: number; p: number; base: number; tod: TOD; detail: number; f: number; special?: Special; litRatio?: number}> = ({b, camX, p, base, tod, detail, f, special, litRatio = 0.58}) => {
   const vpx = 960;
   const xl = vpx + (b.x - camX) * p, w = b.w * p, xr = xl + w;
   if (xr < -400 || xl > 2320) return null;
@@ -93,11 +94,13 @@ const Building: React.FC<{b: B; camX: number; p: number; base: number; tod: TOD;
       {Array.from({length: floors}).map((_, fl) =>
         Array.from({length: cols}).map((__, c) => {
           const wx = xl + (w / cols) * (c + 0.27), wy = top + 40 * p + fl * floorH + floorH * 0.12;
-          const on = r() > 0.42;
-          const g = glass(on);
+          const on = r() > 1 - litRatio;
+          const sp = special && special.floor === fl && special.col === c ? special.level : null;
+          const g = sp === null ? glass(on) : sp <= 0.05 ? '#14303C' : mix('#3A3A2A', '#FFD27A', Math.min(1, sp));
           return (
             <g key={`${fl}-${c}`}>
-              <rect x={wx} y={wy} width={winW} height={winH} fill={g} stroke={INK} strokeWidth={2 * p} />
+              {sp !== null && sp > 1 && <circle cx={wx + winW / 2} cy={wy + winH / 2} r={winW * (1.2 + (sp - 1) * 2.5)} fill="#FFD27A" opacity={Math.min(0.55, (sp - 1) * 0.6)} />}
+              <rect x={wx} y={wy} width={winW} height={winH} fill={g} stroke={sp !== null ? '#E8503A' : INK} strokeWidth={(sp !== null ? 4 : 2) * p} />
               {!night && <path d={`M ${wx + winW * 0.15} ${wy + winH} L ${wx + winW * 0.55} ${wy} L ${wx + winW * 0.75} ${wy} L ${wx + winW * 0.35} ${wy + winH} Z`} fill="#FFFFFF" opacity={0.25} />}
               {night && on && r() > 0.7 && <rect x={wx + winW * 0.15} y={wy + winH * 0.35} width={winW * 0.3} height={winH * 0.65} fill={INK} opacity={0.35} />}
               {detail > 0.6 && <rect x={wx - 4 * p} y={wy + winH} width={winW + 8 * p} height={6 * p} fill={lit('#EFE6D2', tod)} stroke={INK} strokeWidth={1.5 * p} />}
@@ -145,7 +148,11 @@ const Lamp: React.FC<{x: number; tod: TOD}> = ({x, tod}) => {
 };
 
 /** The whole street: sky → far towers → mid row → near row → sidewalk → lamps. Characters go on top (stand at y≈1040). */
-export const CityStreet: React.FC<{tod: TOD; camX: number; children?: React.ReactNode}> = ({tod, camX, children}) => {
+/** A story building placed in the near row (e.g. the family's building) with one special window. */
+export type Hero = {x: number; w?: number; h?: number; floor: number; col: number; level: number; litRatio?: number};
+const HERO_B = (h: Hero): B => ({x: h.x, w: h.w ?? 470, h: h.h ?? 1060, color: '#E8DCC4', seed: 4242, shop: true, tanks: 2, ac: true, awning: '#E8503A'});
+
+export const CityStreet: React.FC<{tod: TOD; camX: number; hero?: Hero; children?: React.ReactNode}> = ({tod, camX, hero, children}) => {
   const f = useCurrentFrame();
   const k = SKY[tod];
   const pave = lit('#CFC2AA', tod);
@@ -182,7 +189,8 @@ export const CityStreet: React.FC<{tod: TOD; camX: number; children?: React.Reac
         </g>
         <rect x={0} y={600} width={1920} height={300} fill={k.haze} opacity={tod === 'night' ? 0.1 : 0.16} />
         {/* near row */}
-        {NEAR.map((b) => <Building key={b.x} b={b} camX={camX} p={1} base={905} tod={tod} detail={1} f={f} />)}
+        {(hero ? NEAR.filter((b) => b.x + b.w < hero.x - 40 || b.x > hero.x + (hero.w ?? 470) + 40) : NEAR).map((b) => <Building key={b.x} b={b} camX={camX} p={1} base={905} tod={tod} detail={1} f={f} />)}
+        {hero && <Building b={HERO_B(hero)} camX={camX} p={1} base={905} tod={tod} detail={1} f={f} special={{floor: hero.floor, col: hero.col, level: hero.level}} litRatio={hero.litRatio ?? 0.3} />}
         {/* sidewalk in perspective */}
         <path d="M -200 905 L 2120 905 L 2300 1080 L -380 1080 Z" fill={pave} stroke={INK} strokeWidth={3} />
         {tiles.map((x) => {

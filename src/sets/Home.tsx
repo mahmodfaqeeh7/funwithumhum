@@ -10,10 +10,12 @@ type Pt = [number, number];
 const L = (a: Pt, b: Pt, t: number): Pt => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 const poly = (...p: Pt[]) => `M ${p.map((q) => `${q[0]} ${q[1]}`).join(' L ')} Z`;
 
-export const HomeRoom: React.FC<{tod: TOD; camX?: number; lamp?: boolean; children?: React.ReactNode}> = ({tod, camX = 0, lamp, children}) => {
+/** lampLevel: 0 = off · 1 = normal · up to 2 = extra bright (story moments). */
+export const HomeRoom: React.FC<{tod: TOD; camX?: number; lamp?: boolean; lampLevel?: number; children?: React.ReactNode}> = ({tod, camX = 0, lamp, lampLevel, children}) => {
   const f = useCurrentFrame();
   const sky = SKY[tod];
-  const lampOn = lamp ?? tod !== 'day';
+  const lv = lampLevel ?? ((lamp ?? tod !== 'day') ? 1 : 0);
+  const lampOn = lv > 0.05;
   const vpx = 960 - camX * 0.35;
   const BL: Pt = [vpx - 600, 130], BR: Pt = [vpx + 600, 130], BRb: Pt = [vpx + 600, 690], BLb: Pt = [vpx - 600, 690];
   const OL: Pt = [-320 - camX, -220], OR: Pt = [2240 - camX, -220], ORb: Pt = [2240 - camX, 1300], OLb: Pt = [-320 - camX, 1300];
@@ -103,14 +105,14 @@ export const HomeRoom: React.FC<{tod: TOD; camX?: number; lamp?: boolean; childr
         <g transform={`translate(${vpx + 470} 0)`}>
           <rect x={-6} y={380} width={12} height={330} fill={lit('#2B1D1A', tod, 0.2)} />
           <ellipse cx={0} cy={712} rx={44} ry={12} fill={lit('#2B1D1A', tod, 0.2)} />
-          <path d="M -60 380 L 60 380 L 40 300 L -40 300 Z" fill={lampOn ? '#FFE3A6' : lit('#F2B33D', tod)} stroke={INK} strokeWidth={4} />
+          <path d="M -60 380 L 60 380 L 40 300 L -40 300 Z" fill={lampOn ? mix('#C9A860', '#FFF1C8', Math.min(1, lv / 1.5)) : lit('#F2B33D', tod)} stroke={INK} strokeWidth={4} />
         </g>
       </svg>
-      {lampOn && <div style={{position: 'absolute', left: vpx + 470 - 500, top: 340 - 500, width: 1000, height: 1000, background: 'radial-gradient(circle, rgba(255,213,138,.32), rgba(255,213,138,0) 60%)'}} />}
+      {lampOn && <div style={{position: 'absolute', left: vpx + 470 - 500 * lv, top: 340 - 500 * lv, width: 1000 * lv, height: 1000 * lv, background: `radial-gradient(circle, rgba(255,213,138,${Math.min(0.6, 0.32 * lv)}), rgba(255,213,138,0) 60%)`}} />}
       {children}
       {/* time-of-day grade: night dims everything except around the lamp */}
       {night && (
-        <AbsoluteFill style={{pointerEvents: 'none', background: `radial-gradient(circle at ${vpx + 470}px 340px, rgba(8,24,34,0) 0, rgba(8,24,34,${lampOn ? 0.15 : 0.45}) 420px, rgba(8,24,34,${lampOn ? 0.5 : 0.62}) 1100px)`}} />
+        <AbsoluteFill style={{pointerEvents: 'none', background: `radial-gradient(circle at ${vpx + 470}px 340px, rgba(8,24,34,0) 0, rgba(8,24,34,${Math.max(0, 0.6 - 0.45 * Math.min(lv, 1.3))}) ${420 * Math.max(0.6, lv)}px, rgba(8,24,34,${Math.max(0.12, 0.74 - 0.26 * lv)}) 1100px)`}} />
       )}
       {tod === 'sunset' && <AbsoluteFill style={{pointerEvents: 'none', background: 'linear-gradient(100deg, rgba(240,138,75,0) 40%, rgba(240,138,75,.12))'}} />}
       <AbsoluteFill style={{pointerEvents: 'none', background: 'radial-gradient(ellipse 80% 75% at 50% 45%, transparent 55%, rgba(0,0,0,.3))'}} />

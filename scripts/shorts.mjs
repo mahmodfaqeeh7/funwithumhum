@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {pickEpisode, epOut} from './lib/episode.mjs';
-import {npx} from './lib/audio.mjs';
+import {npx, propsFile} from './lib/audio.mjs';
 
 const ep = pickEpisode();
 const only = process.argv.find((a) => a.startsWith('--only='))?.split('=')[1];
@@ -19,7 +19,7 @@ for (const sd of sf.shorts) {
   if (sd.lines.some((l) => 'hook' in l && !(lang === 'en' ? l.audio : l.ar?.audio))) console.log(`⚠️  Short ${sd.n} has an unvoiced hook — run: npm run voice:shorts -- --lang=${lang}`);
   const out = `${SDIR}/short${sd.n}${lang === 'en' ? '' : `.${lang}`}.mp4`;
   console.log(`\n🎬 Short ${sd.n} · ${sd.title} → ${out}`);
-  const r = npx(['remotion', 'render', 'src/index.ts', `${prefix}Short${sd.n}`, out, `--props=${JSON.stringify({lang})}`]);
+  const r = npx(['remotion', 'render', 'src/index.ts', `${prefix}Short${sd.n}`, out, propsFile({lang})]);
   if (r.status !== 0) process.exit(r.status ?? 1);
   if (sd.youtube) notes.push(`## Short ${sd.n} — ${sd.title}\nFile: ${out}\n\nTitle: ${sd.youtube.title}\n\nDescription:\n${sd.youtube.description}\n`);
 }

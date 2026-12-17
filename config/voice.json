@@ -62,5 +62,43 @@
     "C": "highpass=f=80,arnndn=m=tools/rnnoise/sh.rnnn:mix=0.9,afftdn=nr=10:nf=-45:tn=1,agate=threshold=0.012:ratio=3:attack=5:release=150,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
     "D": "highpass=f=70,equalizer=f=350:t=q:w=1.2:g=-3,equalizer=f=3200:t=q:w=1.5:g=3,aexciter=amount=2:drive=6:blend=0:freq=6500:ceil=16000,highshelf=f=9000:g=4,acompressor=threshold=-20dB:ratio=2:attack=8:release=120"
   },
-  "cleanupNote": "L = light chain for clean library voices (default). A–D = chains tuned for a home-recorded clone (from the first channel)."
+  "cleanupNote": "L = light chain for clean library voices (default). A–D = chains tuned for a home-recorded clone (from the first channel).",
+  "cast": {
+    "_note": "One voice per character, the SAME in both languages (Mahmoud, Dec 2026: all Jordanian). Voice IDs are not secrets → kept here. Only ELEVENLABS_API_KEY goes in .env. Change a voice = change its id here.",
+    "narrator": {
+      "name": "Samir (Ammani storyteller)",
+      "voiceId": "dtZya8QgrkOnEbmiQOmI"
+    },
+    "hum": {
+      "name": "TEMP: Mohammad Zain (young Jordanian male) — replace with a Voice Design teen boy",
+      "voiceId": "yj98XMKoIiQ9r3DGZiml",
+      "temp": true
+    },
+    "sara": {
+      "name": "Naya (expressive Jordanian/Levantine)",
+      "voiceId": "pG78raDdMo3wMovvBZyC"
+    },
+    "dad": {
+      "name": "Daoud (warm, deep)",
+      "voiceId": "fw7cr3U7H7Q0wGpoCmjW"
+    },
+    "mom": {
+      "name": "Layla (Jordanian, middle-aged)",
+      "voiceId": "g3YpdjT1OTh9cunaumJs"
+    },
+    "extra": {
+      "name": "Bilal (baritone, town characters)",
+      "voiceId": "eTq3V7TvQdxiAcebi0bR"
+    }
+  },
+  "dialogue": {
+    "model": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.45,
+      "similarity_boost": 0.85,
+      "style": 0.15,
+      "use_speaker_boost": true
+    },
+    "note": "Line-by-line voicing for dialogue (scripts/voice-lines.mjs). multilingual_v2 works with every library voice and uses the previous/next line as context so accent and emotion carry over. ≈1 credit/char."
+  }
 }

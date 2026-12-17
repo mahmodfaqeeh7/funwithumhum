@@ -14,8 +14,8 @@ export const langArg = (argv = process.argv) => {
 export const langConfig = (lang) => voiceConfig.langs[lang];
 export const voiceIdFor = (lang) => {
   const env = langConfig(lang).voiceIdEnv;
-  const id = process.env[env];
-  if (!KEY || !id) { console.error(`Missing ELEVENLABS_API_KEY or ${env} in .env`); process.exit(1); }
+  const id = process.env[env] || voiceConfig.cast?.narrator?.voiceId;
+  if (!KEY || !id) { console.error(`Missing ELEVENLABS_API_KEY in .env (or ${env})`); process.exit(1); }
   return id;
 };
 export const cleanupChain = (name = voiceConfig.cleanup) => voiceConfig.cleanupChains[name] ?? voiceConfig.cleanupChains.L;
@@ -93,4 +93,24 @@ export function guardBudget(chars, model) {
     console.error(`⛔ Would go over the monthly budget (${budget.toLocaleString()}). Re-run with --over-budget if Mahmoud approved it.`);
     process.exit(1);
   }
+}
+
+// ---- cast: one voice per character (config/voice.json → cast) ----
+export const castVoice = (speaker = 'narrator') => {
+  const c = voiceConfig.cast?.[speaker] ?? voiceConfig.cast?.narrator;
+  if (!c) { console.error(`No voice for speaker "${speaker}" in config/voice.json → cast`); process.exit(1); }
+  return c;
+};
+/** TTS with an explicit voice id (dialogue lines). */
+export async function ttsVoice(text, voiceId, {model, settings, previous, next, seed, format = voiceConfig.outputFormat} = {}) {
+  if (!KEY) { console.error('Missing ELEVENLABS_API_KEY in .env'); process.exit(1); }
+  const body = {text, model_id: model, voice_settings: settings};
+  if (seed !== undefined) body.seed = seed;
+  if (!/eleven_v[34]/.test(model)) { if (previous) body.previous_text = previous; if (next) body.next_text = next; }
+  const res = await fetch(`${API}/text-to-speech/${voiceId}/with-timestamps?output_format=${format}`, {
+    method: 'POST', headers: {'xi-api-key': KEY, 'Content-Type': 'application/json'}, body: JSON.stringify(body),
+  });
+  if (!res.ok) throw new Error(`ElevenLabs ${res.status}: ${(await res.text()).slice(0, 400)}`);
+  const json = await res.json();
+  return {audio: Buffer.from(json.audio_base64, 'base64'), alignment: json.normalized_alignment ?? json.alignment};
 }
