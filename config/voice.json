@@ -99,6 +99,10 @@
       "style": 0.15,
       "use_speaker_boost": true
     },
-    "note": "Line-by-line voicing for dialogue (scripts/voice-lines.mjs). multilingual_v2 works with every library voice and uses the previous/next line as context so accent and emotion carry over. ≈1 credit/char."
+    "note": "Line-by-line voicing (scripts/voice-lines.mjs). Model per language: EN multilingual_v2 (uses previous/next line as context), AR eleven_v4 — Mahmoud, Dec 2026: v4 is the only model with a good Jordanian accent. v4 ≈ 0.43 credit/char, v2 ≈ 1.",
+    "models": {
+      "en": "eleven_multilingual_v2",
+      "ar": "eleven_v4"
+    }
   }
 }

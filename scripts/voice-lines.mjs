@@ -1,6 +1,7 @@
 // Dialogue voicing: every line in the voice of its speaker (config/voice.json → cast), the same voices in EN and AR.
 // EN sets the timing; AR clips are fitted inside their EN line (sped up ≤ maxTempo, else flagged ⛔ to shorten).
-// Usage: npm run voice:lines -- --episode=<id> [--lang=ar] [--lines=c1-2,c1-3] [--force] [--over-budget]
+// Usage: npm run voice:lines -- --episode=<id> [--lang=ar] [--lines=c1-2,c1-3] [--force] [--model=eleven_v4] [--over-budget]
+// Model per language: config/voice.json → dialogue.models (AR = eleven_v4).
 // Lines that already have audio are skipped (0 credits) unless --force or listed in --lines.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,7 +14,7 @@ const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split('=')
 const EP = pickEpisode().id;
 const LANG = langArg();
 const LC = langConfig(LANG);
-const D = voiceConfig.dialogue;
+const D = {...voiceConfig.dialogue, model: arg('model') ?? voiceConfig.dialogue.models?.[LANG] ?? voiceConfig.dialogue.model};
 const mp = `episodes/${EP}/manifest.json`;
 const m = JSON.parse(fs.readFileSync(mp, 'utf8'));
 const save = () => fs.writeFileSync(mp, JSON.stringify(m, null, 2) + '\n');
