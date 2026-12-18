@@ -25,6 +25,12 @@ if (run('gh', ['repo', 'view', REPO], {quiet: true}).status !== 0) {
   const r = run('gh', ['repo', 'create', REPO, '--public', '--description', 'Humhum family: temporary video links for scheduling']);
   if (r.status !== 0) process.exit(1);
 }
+// a release needs at least one commit → seed a README if the repo is empty
+if (run('gh', ['api', `repos/${REPO}/commits?per_page=1`], {quiet: true}).status !== 0) {
+  const readme = Buffer.from('# humhum-media\nTemporary video links for scheduling. Files are deleted after scheduling.\n').toString('base64');
+  const s = run('gh', ['api', '-X', 'PUT', `repos/${REPO}/contents/README.md`, '-f', 'message=init', '-f', `content=${readme}`], {quiet: true});
+  if (s.status !== 0) { console.error('⛔ Could not seed the repo:', s.stderr); process.exit(1); }
+}
 const files = [ep.out, ep.out.replace(/\.mp4$/, '.ar.m4a')];
 const pdir = `out/parts/${ep.id}`;
 if (fs.existsSync(pdir)) files.push(...fs.readdirSync(pdir).filter((f) => f.endsWith('.mp4')).sort().map((f) => `${pdir}/${f}`));
