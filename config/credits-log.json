@@ -1,1 +1,12 @@
-{"budgetPerMonth": 70000, "entries": []}
+{
+  "budgetPerMonth": 70000,
+  "entries": [
+    {
+      "at": "2026-12-17T21:02:57.494Z",
+      "what": "episode-001-hourkeeper en lines",
+      "chars": 4876,
+      "credits": 4876,
+      "model": "eleven_multilingual_v2"
+    }
+  ]
+}
