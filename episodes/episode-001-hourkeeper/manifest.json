@@ -4335,7 +4335,68 @@
           "speaker": "narrator",
           "text": "On her desk: a bakery apron. And an envelope that said: \"Hum's exam fee. Paid.\"",
           "ar": {
-            "text": "على مكتبها: مريول مخبز. وظرف مكتوب عليه: \"رسوم امتحان حم. مدفوعة.\""
+            "text": "على مكتبها: مريول مخبز. وظرف مكتوب عليه: \"رسوم امتحان حم. مدفوعة.\"",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c2-7_v1.mp3",
+              "durationMs": 6313
+            },
+            "words": [
+              {
+                "text": "على",
+                "startMs": 40,
+                "endMs": 194
+              },
+              {
+                "text": "مكتبها:",
+                "startMs": 246,
+                "endMs": 797
+              },
+              {
+                "text": "مريول",
+                "startMs": 1246,
+                "endMs": 1563
+              },
+              {
+                "text": "مخبز.",
+                "startMs": 1614,
+                "endMs": 2125
+              },
+              {
+                "text": "وظرف",
+                "startMs": 2462,
+                "endMs": 2810
+              },
+              {
+                "text": "مكتوب",
+                "startMs": 2861,
+                "endMs": 3147
+              },
+              {
+                "text": "عليه:",
+                "startMs": 3198,
+                "endMs": 3575
+              },
+              {
+                "text": "\"رسوم",
+                "startMs": 3759,
+                "endMs": 4189
+              },
+              {
+                "text": "امتحان",
+                "startMs": 4220,
+                "endMs": 4587
+              },
+              {
+                "text": "حم.",
+                "startMs": 4649,
+                "endMs": 5068
+              },
+              {
+                "text": "مدفوعة.\"",
+                "startMs": 5354,
+                "endMs": 6079
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c2-7_v1.mp3",
@@ -4438,6 +4499,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:00.268Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c2-7",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -4452,7 +4522,33 @@
           "speaker": "hum",
           "text": "She's been working nights… for me.",
           "ar": {
-            "text": "كانت تشتغل بالليل… عشاني."
+            "text": "كانت تشتغل بالليل… عشاني.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c2-8_v1.mp3",
+              "durationMs": 2783
+            },
+            "words": [
+              {
+                "text": "كانت",
+                "startMs": 10,
+                "endMs": 283
+              },
+              {
+                "text": "تشتغل",
+                "startMs": 313,
+                "endMs": 677
+              },
+              {
+                "text": "بالليل...",
+                "startMs": 727,
+                "endMs": 1393
+              },
+              {
+                "text": "عشاني.",
+                "startMs": 1999,
+                "endMs": 2584
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c2-8_v1.mp3",
@@ -4510,6 +4606,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:01.573Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c2-8",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -4524,7 +4629,88 @@
           "speaker": "narrator",
           "text": "Three nights without sleep. And at four, it wouldn't matter where she was. The Hourkeeper always finds the glass.",
           "ar": {
-            "text": "تلات ليالي بلا نوم. وعالأربعة، ما بتفرق وين ما كانت. حارس الساعات دايماً بلاقي الساعة."
+            "text": "تلات ليالي بلا نوم. وعالأربعة، ما بتفرق وين ما كانت. حارس الساعات دايماً بلاقي الساعة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c2-9_v1.mp3",
+              "durationMs": 7982
+            },
+            "words": [
+              {
+                "text": "تلات",
+                "startMs": 46,
+                "endMs": 372
+              },
+              {
+                "text": "ليالي",
+                "startMs": 430,
+                "endMs": 813
+              },
+              {
+                "text": "بلا",
+                "startMs": 871,
+                "endMs": 1045
+              },
+              {
+                "text": "نوم.",
+                "startMs": 1091,
+                "endMs": 1486
+              },
+              {
+                "text": "وعالأربعة،",
+                "startMs": 2090,
+                "endMs": 2937
+              },
+              {
+                "text": "ما",
+                "startMs": 3181,
+                "endMs": 3297
+              },
+              {
+                "text": "بتفرق",
+                "startMs": 3344,
+                "endMs": 3727
+              },
+              {
+                "text": "وين",
+                "startMs": 3820,
+                "endMs": 3994
+              },
+              {
+                "text": "ما",
+                "startMs": 4052,
+                "endMs": 4110
+              },
+              {
+                "text": "كانت.",
+                "startMs": 4168,
+                "endMs": 4760
+              },
+              {
+                "text": "حارس",
+                "startMs": 5271,
+                "endMs": 5631
+              },
+              {
+                "text": "الساعات",
+                "startMs": 5689,
+                "endMs": 6258
+              },
+              {
+                "text": "دايماً",
+                "startMs": 6467,
+                "endMs": 6803
+              },
+              {
+                "text": "بلاقي",
+                "startMs": 6850,
+                "endMs": 7117
+              },
+              {
+                "text": "الساعة.",
+                "startMs": 7152,
+                "endMs": 7732
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c2-9_v1.mp3",
@@ -4647,6 +4833,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:02.867Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c2-9",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -4661,7 +4856,108 @@
           "speaker": "narrator",
           "text": "If you've ever done something stupid for someone you love, you're in the right place. Subscribe, because what Hum did next was worse.",
           "ar": {
-            "text": "إذا عمرك عملت إشي أهبل عشان حدا بتحبه، إنت بالمكان الصح. اشترك، لأنه اللي عمله حم بعدها كان أسوأ."
+            "text": "إذا عمرك عملت إشي أهبل عشان حدا بتحبه، إنت بالمكان الصح. اشترك، لأنه اللي عمله حم بعدها كان أسوأ.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c2-10_v1.mp3",
+              "durationMs": 8250
+            },
+            "words": [
+              {
+                "text": "إذا",
+                "startMs": 41,
+                "endMs": 241
+              },
+              {
+                "text": "عمرك",
+                "startMs": 282,
+                "endMs": 533
+              },
+              {
+                "text": "عملت",
+                "startMs": 596,
+                "endMs": 806
+              },
+              {
+                "text": "إشي",
+                "startMs": 858,
+                "endMs": 1057
+              },
+              {
+                "text": "أهبل",
+                "startMs": 1088,
+                "endMs": 1443
+              },
+              {
+                "text": "عشان",
+                "startMs": 1507,
+                "endMs": 1747
+              },
+              {
+                "text": "حدا",
+                "startMs": 1789,
+                "endMs": 1945
+              },
+              {
+                "text": "بتحبه،",
+                "startMs": 1977,
+                "endMs": 2615
+              },
+              {
+                "text": "إنت",
+                "startMs": 3075,
+                "endMs": 3327
+              },
+              {
+                "text": "بالمكان",
+                "startMs": 3390,
+                "endMs": 3808
+              },
+              {
+                "text": "الصح.",
+                "startMs": 3839,
+                "endMs": 4341
+              },
+              {
+                "text": "اشترك،",
+                "startMs": 4802,
+                "endMs": 5503
+              },
+              {
+                "text": "لأنه",
+                "startMs": 5848,
+                "endMs": 6088
+              },
+              {
+                "text": "اللي",
+                "startMs": 6109,
+                "endMs": 6235
+              },
+              {
+                "text": "عمله",
+                "startMs": 6266,
+                "endMs": 6496
+              },
+              {
+                "text": "حم",
+                "startMs": 6528,
+                "endMs": 6664
+              },
+              {
+                "text": "بعدها",
+                "startMs": 6706,
+                "endMs": 7134
+              },
+              {
+                "text": "كان",
+                "startMs": 7291,
+                "endMs": 7532
+              },
+              {
+                "text": "أسوأ.",
+                "startMs": 7563,
+                "endMs": 8024
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c2-10_v1.mp3",
@@ -4804,6 +5100,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:04.134Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c2-10",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -4818,7 +5123,78 @@
           "speaker": "narrator",
           "text": "In this town, nobody walks outside after midnight. The streets belong to someone else.",
           "ar": {
-            "text": "بهاي الحارة، ولا حدا بيمشي برّا بعد نص الليل. الشوارع إلها صاحب تاني."
+            "text": "بهاي الحارة، ولا حدا بيمشي برّا بعد نص الليل. الشوارع إلها صاحب تاني.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-1_v1.mp3",
+              "durationMs": 5571
+            },
+            "words": [
+              {
+                "text": "بهاي",
+                "startMs": 43,
+                "endMs": 270
+              },
+              {
+                "text": "الحارة،",
+                "startMs": 303,
+                "endMs": 1039
+              },
+              {
+                "text": "ولا",
+                "startMs": 1234,
+                "endMs": 1460
+              },
+              {
+                "text": "حدا",
+                "startMs": 1514,
+                "endMs": 1677
+              },
+              {
+                "text": "بيمشي",
+                "startMs": 1720,
+                "endMs": 1969
+              },
+              {
+                "text": "برّا",
+                "startMs": 2012,
+                "endMs": 2305
+              },
+              {
+                "text": "بعد",
+                "startMs": 2359,
+                "endMs": 2499
+              },
+              {
+                "text": "نص",
+                "startMs": 2542,
+                "endMs": 2737
+              },
+              {
+                "text": "الليل.",
+                "startMs": 2802,
+                "endMs": 3257
+              },
+              {
+                "text": "الشوارع",
+                "startMs": 3732,
+                "endMs": 4208
+              },
+              {
+                "text": "إلها",
+                "startMs": 4263,
+                "endMs": 4447
+              },
+              {
+                "text": "صاحب",
+                "startMs": 4523,
+                "endMs": 4847
+              },
+              {
+                "text": "تاني.",
+                "startMs": 4912,
+                "endMs": 5323
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-1_v1.mp3",
@@ -4916,6 +5292,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:05.251Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-1",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -4930,7 +5315,98 @@
           "speaker": "narrator",
           "text": "Hum ran anyway. Hood up. Past dark windows, toward the only light still on: the bakery on the corner.",
           "ar": {
-            "text": "حم ركض ولا همّه. الكبّوت على راسه. من جنب شبابيك معتمة، لآخر ضو لسا شاعل: المخبز عالزاوية."
+            "text": "حم ركض ولا همّه. الكبّوت على راسه. من جنب شبابيك معتمة، لآخر ضو لسا شاعل: المخبز عالزاوية.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-2_v1.mp3",
+              "durationMs": 8899
+            },
+            "words": [
+              {
+                "text": "حم",
+                "startMs": 46,
+                "endMs": 290
+              },
+              {
+                "text": "ركض",
+                "startMs": 383,
+                "endMs": 627
+              },
+              {
+                "text": "ولا",
+                "startMs": 662,
+                "endMs": 824
+              },
+              {
+                "text": "همّه.",
+                "startMs": 882,
+                "endMs": 1382
+              },
+              {
+                "text": "الكبّوت",
+                "startMs": 1985,
+                "endMs": 2577
+              },
+              {
+                "text": "على",
+                "startMs": 2635,
+                "endMs": 2740
+              },
+              {
+                "text": "راسه.",
+                "startMs": 2798,
+                "endMs": 3274
+              },
+              {
+                "text": "من",
+                "startMs": 3715,
+                "endMs": 3855
+              },
+              {
+                "text": "جنب",
+                "startMs": 3924,
+                "endMs": 4110
+              },
+              {
+                "text": "شبابيك",
+                "startMs": 4191,
+                "endMs": 4574
+              },
+              {
+                "text": "معتمة،",
+                "startMs": 4644,
+                "endMs": 5201
+              },
+              {
+                "text": "لآخر",
+                "startMs": 5410,
+                "endMs": 5782
+              },
+              {
+                "text": "ضو",
+                "startMs": 5863,
+                "endMs": 6049
+              },
+              {
+                "text": "لسا",
+                "startMs": 6118,
+                "endMs": 6374
+              },
+              {
+                "text": "شاعل:",
+                "startMs": 6420,
+                "endMs": 6978
+              },
+              {
+                "text": "المخبز",
+                "startMs": 7488,
+                "endMs": 7964
+              },
+              {
+                "text": "عالزاوية.",
+                "startMs": 8022,
+                "endMs": 8649
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-2_v1.mp3",
@@ -5053,6 +5529,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:06.599Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-2",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5067,7 +5552,68 @@
           "speaker": "narrator",
           "text": "Then he heard it. Slow footsteps. Heavy. Three streets away. Then two.",
           "ar": {
-            "text": "وبعدين سمعه. خطوات بطيئة. تقيلة. على بعد تلات شوارع. بعدين شارعين."
+            "text": "وبعدين سمعه. خطوات بطيئة. تقيلة. على بعد تلات شوارع. بعدين شارعين.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-3_v1.mp3",
+              "durationMs": 6979
+            },
+            "words": [
+              {
+                "text": "وبعدين",
+                "startMs": 20,
+                "endMs": 395
+              },
+              {
+                "text": "سمعه.",
+                "startMs": 455,
+                "endMs": 900
+              },
+              {
+                "text": "خطوات",
+                "startMs": 1345,
+                "endMs": 1759
+              },
+              {
+                "text": "بطيئة.",
+                "startMs": 1800,
+                "endMs": 2316
+              },
+              {
+                "text": "تقيلة.",
+                "startMs": 2922,
+                "endMs": 3519
+              },
+              {
+                "text": "على",
+                "startMs": 4045,
+                "endMs": 4196
+              },
+              {
+                "text": "بعد",
+                "startMs": 4247,
+                "endMs": 4439
+              },
+              {
+                "text": "تلات",
+                "startMs": 4510,
+                "endMs": 4742
+              },
+              {
+                "text": "شوارع.",
+                "startMs": 4803,
+                "endMs": 5430
+              },
+              {
+                "text": "بعدين",
+                "startMs": 5764,
+                "endMs": 6047
+              },
+              {
+                "text": "شارعين.",
+                "startMs": 6107,
+                "endMs": 6754
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-3_v1.mp3",
@@ -5155,6 +5701,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:07.704Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-3",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5169,7 +5724,33 @@
           "speaker": "hum",
           "text": "Not yet. It's not four yet…",
           "ar": {
-            "text": "لسا. لسا مش أربعة…"
+            "text": "لسا. لسا مش أربعة…",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-4_v1.mp3",
+              "durationMs": 2409
+            },
+            "words": [
+              {
+                "text": "لسا.",
+                "startMs": 23,
+                "endMs": 604
+              },
+              {
+                "text": "لسا",
+                "startMs": 987,
+                "endMs": 1219
+              },
+              {
+                "text": "مش",
+                "startMs": 1242,
+                "endMs": 1382
+              },
+              {
+                "text": "أربعة...",
+                "startMs": 1440,
+                "endMs": 2159
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-4_v1.mp3",
@@ -5227,6 +5808,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:08.656Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-4",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5241,7 +5831,58 @@
           "speaker": "narrator",
           "text": "The Hourkeeper was early tonight. Checking the streets first.",
           "ar": {
-            "text": "حارس الساعات إجا بكير الليلة. عم يفحص الشوارع أول."
+            "text": "حارس الساعات إجا بكير الليلة. عم يفحص الشوارع أول.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-5_v1.mp3",
+              "durationMs": 4022
+            },
+            "words": [
+              {
+                "text": "حارس",
+                "startMs": 42,
+                "endMs": 357
+              },
+              {
+                "text": "الساعات",
+                "startMs": 409,
+                "endMs": 818
+              },
+              {
+                "text": "إجا",
+                "startMs": 849,
+                "endMs": 976
+              },
+              {
+                "text": "بكير",
+                "startMs": 1007,
+                "endMs": 1332
+              },
+              {
+                "text": "الليلة.",
+                "startMs": 1374,
+                "endMs": 1825
+              },
+              {
+                "text": "عم",
+                "startMs": 2371,
+                "endMs": 2496
+              },
+              {
+                "text": "يفحص",
+                "startMs": 2539,
+                "endMs": 2821
+              },
+              {
+                "text": "الشوارع",
+                "startMs": 2853,
+                "endMs": 3315
+              },
+              {
+                "text": "أول.",
+                "startMs": 3346,
+                "endMs": 3786
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-5_v1.mp3",
@@ -5314,6 +5955,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:09.682Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-5",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5328,7 +5978,58 @@
           "speaker": "narrator",
           "text": "Hum hid behind the bread carts. The footsteps stopped. Right beside him.",
           "ar": {
-            "text": "حم تخبّى ورا عربايات الخبز. الخطوات وقفت. جنبه بالزبط."
+            "text": "حم تخبّى ورا عربايات الخبز. الخطوات وقفت. جنبه بالزبط.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-6_v1.mp3",
+              "durationMs": 5591
+            },
+            "words": [
+              {
+                "text": "حم",
+                "startMs": 43,
+                "endMs": 241
+              },
+              {
+                "text": "تخبّى",
+                "startMs": 296,
+                "endMs": 823
+              },
+              {
+                "text": "ورا",
+                "startMs": 966,
+                "endMs": 1174
+              },
+              {
+                "text": "عربايات",
+                "startMs": 1218,
+                "endMs": 1711
+              },
+              {
+                "text": "الخبز.",
+                "startMs": 1766,
+                "endMs": 2458
+              },
+              {
+                "text": "الخطوات",
+                "startMs": 2765,
+                "endMs": 3379
+              },
+              {
+                "text": "وقفت.",
+                "startMs": 3423,
+                "endMs": 4005
+              },
+              {
+                "text": "جنبه",
+                "startMs": 4367,
+                "endMs": 4662
+              },
+              {
+                "text": "بالزبط.",
+                "startMs": 4695,
+                "endMs": 5343
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-6_v1.mp3",
@@ -5416,6 +6117,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:10.693Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-6",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5430,7 +6140,63 @@
           "speaker": "narrator",
           "text": "Something tall stood there, counting under its breath. Then it moved on.",
           "ar": {
-            "text": "إشي طويل وقف هناك، عم يعدّ بصوت واطي. وبعدين كمّل."
+            "text": "إشي طويل وقف هناك، عم يعدّ بصوت واطي. وبعدين كمّل.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-7_v1.mp3",
+              "durationMs": 4731
+            },
+            "words": [
+              {
+                "text": "إشي",
+                "startMs": 12,
+                "endMs": 302
+              },
+              {
+                "text": "طويل",
+                "startMs": 360,
+                "endMs": 592
+              },
+              {
+                "text": "وقف",
+                "startMs": 650,
+                "endMs": 964
+              },
+              {
+                "text": "هناك،",
+                "startMs": 1045,
+                "endMs": 1602
+              },
+              {
+                "text": "عم",
+                "startMs": 1683,
+                "endMs": 1869
+              },
+              {
+                "text": "يعدّ",
+                "startMs": 1916,
+                "endMs": 2171
+              },
+              {
+                "text": "بصوت",
+                "startMs": 2194,
+                "endMs": 2473
+              },
+              {
+                "text": "واطي.",
+                "startMs": 2531,
+                "endMs": 3077
+              },
+              {
+                "text": "وبعدين",
+                "startMs": 3355,
+                "endMs": 3831
+              },
+              {
+                "text": "كمّل.",
+                "startMs": 3889,
+                "endMs": 4481
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-7_v1.mp3",
@@ -5518,6 +6284,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:11.647Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-7",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5532,7 +6307,38 @@
           "speaker": "sara",
           "text": "Hum?! What are you doing out here?",
           "ar": {
-            "text": "حم؟! شو بتعمل هون برّا؟"
+            "text": "حم؟! شو بتعمل هون برّا؟",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-8_v1.mp3",
+              "durationMs": 2647
+            },
+            "words": [
+              {
+                "text": "حم؟!",
+                "startMs": 46,
+                "endMs": 580
+              },
+              {
+                "text": "شو",
+                "startMs": 1091,
+                "endMs": 1254
+              },
+              {
+                "text": "بتعمل",
+                "startMs": 1289,
+                "endMs": 1672
+              },
+              {
+                "text": "هون",
+                "startMs": 1730,
+                "endMs": 1916
+              },
+              {
+                "text": "برّا؟",
+                "startMs": 1974,
+                "endMs": 2496
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-8_v1.mp3",
@@ -5595,6 +6401,15 @@
           "speaker": "sara",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:12.735Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-8",
+          "speaker": "sara",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5609,7 +6424,58 @@
           "speaker": "hum",
           "text": "What am I doing? You haven't slept in three nights!",
           "ar": {
-            "text": "شو بعمل أنا؟ إنتِ إلك تلات ليالي ما نمتي!"
+            "text": "شو بعمل أنا؟ إنتِ إلك تلات ليالي ما نمتي!",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-9_v1.mp3",
+              "durationMs": 3519
+            },
+            "words": [
+              {
+                "text": "شو",
+                "startMs": 12,
+                "endMs": 158
+              },
+              {
+                "text": "بعمل",
+                "startMs": 191,
+                "endMs": 440
+              },
+              {
+                "text": "أنا؟",
+                "startMs": 485,
+                "endMs": 969
+              },
+              {
+                "text": "إنتِ",
+                "startMs": 1342,
+                "endMs": 1623
+              },
+              {
+                "text": "إلك",
+                "startMs": 1668,
+                "endMs": 1893
+              },
+              {
+                "text": "تلات",
+                "startMs": 1961,
+                "endMs": 2232
+              },
+              {
+                "text": "ليالي",
+                "startMs": 2299,
+                "endMs": 2592
+              },
+              {
+                "text": "ما",
+                "startMs": 2638,
+                "endMs": 2694
+              },
+              {
+                "text": "نمتي!",
+                "startMs": 2728,
+                "endMs": 3269
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-9_v1.mp3",
@@ -5687,6 +6553,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:13.693Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-9",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5701,7 +6576,68 @@
           "speaker": "sara",
           "text": "Someone had to pay for your exam. Dad's shop barely makes enough. Just go home.",
           "ar": {
-            "text": "كان لازم حدا يدفع امتحانك. محل بابا بالكاد بجيب. روّح عالبيت."
+            "text": "كان لازم حدا يدفع امتحانك. محل بابا بالكاد بجيب. روّح عالبيت.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-10_v1.mp3",
+              "durationMs": 5693
+            },
+            "words": [
+              {
+                "text": "كان",
+                "startMs": 11,
+                "endMs": 186
+              },
+              {
+                "text": "لازم",
+                "startMs": 237,
+                "endMs": 475
+              },
+              {
+                "text": "حدا",
+                "startMs": 527,
+                "endMs": 702
+              },
+              {
+                "text": "يدفع",
+                "startMs": 744,
+                "endMs": 992
+              },
+              {
+                "text": "امتحانك.",
+                "startMs": 1022,
+                "endMs": 1942
+              },
+              {
+                "text": "محل",
+                "startMs": 2189,
+                "endMs": 2468
+              },
+              {
+                "text": "بابا",
+                "startMs": 2530,
+                "endMs": 2737
+              },
+              {
+                "text": "بالكاد",
+                "startMs": 2778,
+                "endMs": 3149
+              },
+              {
+                "text": "بجيب.",
+                "startMs": 3201,
+                "endMs": 3821
+              },
+              {
+                "text": "روّح",
+                "startMs": 4357,
+                "endMs": 4740
+              },
+              {
+                "text": "عالبيت.",
+                "startMs": 4791,
+                "endMs": 5473
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-10_v1.mp3",
@@ -5804,6 +6740,15 @@
           "speaker": "sara",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:14.781Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-10",
+          "speaker": "sara",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5818,7 +6763,58 @@
           "speaker": "hum",
           "text": "Your glass is empty, Sara. At four, it's you he takes.",
           "ar": {
-            "text": "ساعتك فاضية يا سارة. عالأربعة، إنتِ اللي رح ياخدك."
+            "text": "ساعتك فاضية يا سارة. عالأربعة، إنتِ اللي رح ياخدك.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-11_v1.mp3",
+              "durationMs": 4259
+            },
+            "words": [
+              {
+                "text": "ساعتك",
+                "startMs": 20,
+                "endMs": 374
+              },
+              {
+                "text": "فاضية",
+                "startMs": 444,
+                "endMs": 686
+              },
+              {
+                "text": "يا",
+                "startMs": 727,
+                "endMs": 788
+              },
+              {
+                "text": "سارة.",
+                "startMs": 838,
+                "endMs": 1353
+              },
+              {
+                "text": "عالأربعة،",
+                "startMs": 1797,
+                "endMs": 2635
+              },
+              {
+                "text": "إنتِ",
+                "startMs": 2877,
+                "endMs": 3119
+              },
+              {
+                "text": "اللي",
+                "startMs": 3150,
+                "endMs": 3261
+              },
+              {
+                "text": "رح",
+                "startMs": 3301,
+                "endMs": 3432
+              },
+              {
+                "text": "ياخدك.",
+                "startMs": 3483,
+                "endMs": 4049
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-11_v1.mp3",
@@ -5901,6 +6897,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:15.800Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-11",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -5915,7 +6920,58 @@
           "speaker": "narrator",
           "text": "Sara looked at the clock on the bakery wall. Three thirty-one.",
           "ar": {
-            "text": "سارة طلّعت على ساعة الحيط بالمخبز. تلاتة وواحد وتلاتين."
+            "text": "سارة طلّعت على ساعة الحيط بالمخبز. تلاتة وواحد وتلاتين.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-12_v1.mp3",
+              "durationMs": 4772
+            },
+            "words": [
+              {
+                "text": "سارة",
+                "startMs": 20,
+                "endMs": 343
+              },
+              {
+                "text": "طلّعت",
+                "startMs": 363,
+                "endMs": 697
+              },
+              {
+                "text": "على",
+                "startMs": 747,
+                "endMs": 858
+              },
+              {
+                "text": "ساعة",
+                "startMs": 929,
+                "endMs": 1202
+              },
+              {
+                "text": "الحيط",
+                "startMs": 1252,
+                "endMs": 1636
+              },
+              {
+                "text": "بالمخبز.",
+                "startMs": 1737,
+                "endMs": 2473
+              },
+              {
+                "text": "تلاتة",
+                "startMs": 2857,
+                "endMs": 3210
+              },
+              {
+                "text": "وواحد",
+                "startMs": 3241,
+                "endMs": 3655
+              },
+              {
+                "text": "وتلاتين.",
+                "startMs": 3837,
+                "endMs": 4543
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-12_v1.mp3",
@@ -5998,6 +7054,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:16.798Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-12",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6012,7 +7077,38 @@
           "speaker": "sara",
           "text": "Then we have twenty-nine minutes.",
           "ar": {
-            "text": "يعني معنا تسعة وعشرين دقيقة."
+            "text": "يعني معنا تسعة وعشرين دقيقة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c3-13_v1.mp3",
+              "durationMs": 2043
+            },
+            "words": [
+              {
+                "text": "يعني",
+                "startMs": 42,
+                "endMs": 342
+              },
+              {
+                "text": "معنا",
+                "startMs": 395,
+                "endMs": 651
+              },
+              {
+                "text": "تسعة",
+                "startMs": 716,
+                "endMs": 993
+              },
+              {
+                "text": "وعشرين",
+                "startMs": 1014,
+                "endMs": 1420
+              },
+              {
+                "text": "دقيقة.",
+                "startMs": 1473,
+                "endMs": 1954
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c3-13_v1.mp3",
@@ -6065,6 +7161,15 @@
           "speaker": "sara",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:17.696Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c3-13",
+          "speaker": "sara",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6079,7 +7184,113 @@
           "speaker": "narrator",
           "text": "They got home at three forty-six. Sara's glass: empty. Hum's glass: empty. You can't sleep six hours in fourteen minutes.",
           "ar": {
-            "text": "وصلوا البيت الساعة تلاتة وستة وأربعين. ساعة سارة: فاضية. ساعة حم: فاضية. وما في حدا بينام ست ساعات بأربعطعش دقيقة."
+            "text": "وصلوا البيت الساعة تلاتة وستة وأربعين. ساعة سارة: فاضية. ساعة حم: فاضية. وما في حدا بينام ست ساعات بأربعطعش دقيقة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-1_v1.mp3",
+              "durationMs": 11745
+            },
+            "words": [
+              {
+                "text": "وصلوا",
+                "startMs": 10,
+                "endMs": 343
+              },
+              {
+                "text": "البيت",
+                "startMs": 363,
+                "endMs": 747
+              },
+              {
+                "text": "الساعة",
+                "startMs": 959,
+                "endMs": 1403
+              },
+              {
+                "text": "تلاتة",
+                "startMs": 1423,
+                "endMs": 1877
+              },
+              {
+                "text": "وستة",
+                "startMs": 2059,
+                "endMs": 2433
+              },
+              {
+                "text": "وأربعين.",
+                "startMs": 2453,
+                "endMs": 3099
+              },
+              {
+                "text": "ساعة",
+                "startMs": 3806,
+                "endMs": 4230
+              },
+              {
+                "text": "سارة:",
+                "startMs": 4836,
+                "endMs": 5361
+              },
+              {
+                "text": "فاضية.",
+                "startMs": 5744,
+                "endMs": 6320
+              },
+              {
+                "text": "ساعة",
+                "startMs": 6764,
+                "endMs": 7047
+              },
+              {
+                "text": "حم:",
+                "startMs": 7107,
+                "endMs": 7542
+              },
+              {
+                "text": "فاضية.",
+                "startMs": 7723,
+                "endMs": 8309
+              },
+              {
+                "text": "وما",
+                "startMs": 8642,
+                "endMs": 8864
+              },
+              {
+                "text": "في",
+                "startMs": 8915,
+                "endMs": 8985
+              },
+              {
+                "text": "حدا",
+                "startMs": 9046,
+                "endMs": 9207
+              },
+              {
+                "text": "بينام",
+                "startMs": 9257,
+                "endMs": 9530
+              },
+              {
+                "text": "ست",
+                "startMs": 9590,
+                "endMs": 9722
+              },
+              {
+                "text": "ساعات",
+                "startMs": 9763,
+                "endMs": 10207
+              },
+              {
+                "text": "بأربعطعش",
+                "startMs": 10317,
+                "endMs": 10863
+              },
+              {
+                "text": "دقيقة.",
+                "startMs": 10934,
+                "endMs": 11509
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-1_v1.mp3",
@@ -6207,6 +7418,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:19.277Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-1",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6221,7 +7441,83 @@
           "speaker": "narrator",
           "text": "Hum stared at the glasses. And then he heard Dad's voice in his head: he looks at one thing only.",
           "ar": {
-            "text": "حم ضل يبحلق بالساعات. وبعدين سمع صوت أبوه براسه: بطّلع على إشي واحد بس."
+            "text": "حم ضل يبحلق بالساعات. وبعدين سمع صوت أبوه براسه: بطّلع على إشي واحد بس.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-2_v1.mp3",
+              "durationMs": 7251
+            },
+            "words": [
+              {
+                "text": "حم",
+                "startMs": 12,
+                "endMs": 337
+              },
+              {
+                "text": "ضل",
+                "startMs": 720,
+                "endMs": 952
+              },
+              {
+                "text": "يبحلق",
+                "startMs": 975,
+                "endMs": 1289
+              },
+              {
+                "text": "بالساعات.",
+                "startMs": 1347,
+                "endMs": 2055
+              },
+              {
+                "text": "وبعدين",
+                "startMs": 2752,
+                "endMs": 3181
+              },
+              {
+                "text": "سمع",
+                "startMs": 3251,
+                "endMs": 3495
+              },
+              {
+                "text": "صوت",
+                "startMs": 3576,
+                "endMs": 3796
+              },
+              {
+                "text": "أبوه",
+                "startMs": 3820,
+                "endMs": 4145
+              },
+              {
+                "text": "براسه:",
+                "startMs": 4214,
+                "endMs": 4818
+              },
+              {
+                "text": "بطّلع",
+                "startMs": 5329,
+                "endMs": 5747
+              },
+              {
+                "text": "على",
+                "startMs": 5782,
+                "endMs": 5909
+              },
+              {
+                "text": "إشي",
+                "startMs": 5968,
+                "endMs": 6153
+              },
+              {
+                "text": "واحد",
+                "startMs": 6200,
+                "endMs": 6502
+              },
+              {
+                "text": "بس.",
+                "startMs": 6548,
+                "endMs": 7001
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-2_v1.mp3",
@@ -6349,6 +7645,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:20.322Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-2",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6363,7 +7668,43 @@
           "speaker": "hum",
           "text": "He doesn't check us. He checks the sand.",
           "ar": {
-            "text": "هو ما بفحصنا إحنا. بفحص الرمل."
+            "text": "هو ما بفحصنا إحنا. بفحص الرمل.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-3_v1.mp3",
+              "durationMs": 2335
+            },
+            "words": [
+              {
+                "text": "هو",
+                "startMs": 20,
+                "endMs": 171
+              },
+              {
+                "text": "ما",
+                "startMs": 252,
+                "endMs": 303
+              },
+              {
+                "text": "بفحصنا",
+                "startMs": 353,
+                "endMs": 777
+              },
+              {
+                "text": "إحنا.",
+                "startMs": 808,
+                "endMs": 1161
+              },
+              {
+                "text": "بفحص",
+                "startMs": 1312,
+                "endMs": 1636
+              },
+              {
+                "text": "الرمل.",
+                "startMs": 1706,
+                "endMs": 2130
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-3_v1.mp3",
@@ -6431,6 +7772,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:21.068Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-3",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6445,7 +7795,18 @@
           "speaker": "sara",
           "text": "So?",
           "ar": {
-            "text": "وبعدين؟"
+            "text": "وبعدين؟",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-4_v1.mp3",
+              "durationMs": 914
+            },
+            "words": [
+              {
+                "text": "وبعدين؟",
+                "startMs": 10,
+                "endMs": 697
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-4_v1.mp3",
@@ -6478,6 +7839,15 @@
           "speaker": "sara",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:21.762Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-4",
+          "speaker": "sara",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6492,7 +7862,28 @@
           "speaker": "hum",
           "text": "So sand can move.",
           "ar": {
-            "text": "يعني الرمل بيتحرّك."
+            "text": "يعني الرمل بيتحرّك.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-5_v1.mp3",
+              "durationMs": 2219
+            },
+            "words": [
+              {
+                "text": "يعني",
+                "startMs": 20,
+                "endMs": 243
+              },
+              {
+                "text": "الرمل",
+                "startMs": 263,
+                "endMs": 677
+              },
+              {
+                "text": "بيتحرّك.",
+                "startMs": 1121,
+                "endMs": 1989
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-5_v1.mp3",
@@ -6540,6 +7931,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:22.571Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-5",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6554,7 +7954,78 @@
           "speaker": "narrator",
           "text": "Maya, the little cousin sleeping over: twelve hours. Dad: nine. Mom: eight. Teta: seven.",
           "ar": {
-            "text": "مايا، بنت عمّهم النايمة عندهم: اتناعش ساعة. بابا: تسعة. ماما: تمانية. تيتا: سبعة."
+            "text": "مايا، بنت عمّهم النايمة عندهم: اتناعش ساعة. بابا: تسعة. ماما: تمانية. تيتا: سبعة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-6_v1.mp3",
+              "durationMs": 11341
+            },
+            "words": [
+              {
+                "text": "مايا،",
+                "startMs": 45,
+                "endMs": 667
+              },
+              {
+                "text": "بنت",
+                "startMs": 905,
+                "endMs": 1153
+              },
+              {
+                "text": "عمّهم",
+                "startMs": 1210,
+                "endMs": 1572
+              },
+              {
+                "text": "النايمة",
+                "startMs": 1606,
+                "endMs": 1899
+              },
+              {
+                "text": "عندهم:",
+                "startMs": 1933,
+                "endMs": 2567
+              },
+              {
+                "text": "اتناعش",
+                "startMs": 2997,
+                "endMs": 3449
+              },
+              {
+                "text": "ساعة.",
+                "startMs": 3506,
+                "endMs": 3957
+              },
+              {
+                "text": "بابا:",
+                "startMs": 4886,
+                "endMs": 5372
+              },
+              {
+                "text": "تسعة.",
+                "startMs": 5959,
+                "endMs": 6616
+              },
+              {
+                "text": "ماما:",
+                "startMs": 7294,
+                "endMs": 7803
+              },
+              {
+                "text": "تمانية.",
+                "startMs": 8232,
+                "endMs": 8877
+              },
+              {
+                "text": "تيتا:",
+                "startMs": 9555,
+                "endMs": 10121
+              },
+              {
+                "text": "سبعة.",
+                "startMs": 10551,
+                "endMs": 11082
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-6_v1.mp3",
@@ -6652,6 +8123,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:24.013Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-6",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6666,7 +8146,83 @@
           "speaker": "hum",
           "text": "Thirty-six hours. Six of us. Six hours each. It's exactly enough. Not one grain extra.",
           "ar": {
-            "text": "ستة وتلاتين ساعة. إحنا ستة. ست ساعات لكل واحد. بتكفي بالزبط. ولا حبة زيادة."
+            "text": "ستة وتلاتين ساعة. إحنا ستة. ست ساعات لكل واحد. بتكفي بالزبط. ولا حبة زيادة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-7_v1.mp3",
+              "durationMs": 8098
+            },
+            "words": [
+              {
+                "text": "ستة",
+                "startMs": 10,
+                "endMs": 343
+              },
+              {
+                "text": "وتلاتين",
+                "startMs": 374,
+                "endMs": 817
+              },
+              {
+                "text": "ساعة.",
+                "startMs": 889,
+                "endMs": 1474
+              },
+              {
+                "text": "إحنا",
+                "startMs": 1645,
+                "endMs": 1857
+              },
+              {
+                "text": "ستة.",
+                "startMs": 1908,
+                "endMs": 2433
+              },
+              {
+                "text": "ست",
+                "startMs": 2857,
+                "endMs": 3119
+              },
+              {
+                "text": "ساعات",
+                "startMs": 3221,
+                "endMs": 3705
+              },
+              {
+                "text": "لكل",
+                "startMs": 3857,
+                "endMs": 4210
+              },
+              {
+                "text": "واحد.",
+                "startMs": 4310,
+                "endMs": 4846
+              },
+              {
+                "text": "بتكفي",
+                "startMs": 5411,
+                "endMs": 5845
+              },
+              {
+                "text": "بالزبط.",
+                "startMs": 5886,
+                "endMs": 6633
+              },
+              {
+                "text": "ولا",
+                "startMs": 6723,
+                "endMs": 6916
+              },
+              {
+                "text": "حبة",
+                "startMs": 6966,
+                "endMs": 7168
+              },
+              {
+                "text": "زيادة.",
+                "startMs": 7218,
+                "endMs": 7875
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-7_v1.mp3",
@@ -6769,6 +8325,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:25.376Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-7",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6783,7 +8348,33 @@
           "speaker": "sara",
           "text": "Exactly? Hum… your hands are shaking.",
           "ar": {
-            "text": "بالزبط؟ حم… إيديك بترجف."
+            "text": "بالزبط؟ حم… إيديك بترجف.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-8_v1.mp3",
+              "durationMs": 3292
+            },
+            "words": [
+              {
+                "text": "بالزبط؟",
+                "startMs": 12,
+                "endMs": 639
+              },
+              {
+                "text": "حم...",
+                "startMs": 1080,
+                "endMs": 1567
+              },
+              {
+                "text": "إيديك",
+                "startMs": 2009,
+                "endMs": 2299
+              },
+              {
+                "text": "بترجف.",
+                "startMs": 2357,
+                "endMs": 3042
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-8_v1.mp3",
@@ -6841,6 +8432,15 @@
           "speaker": "sara",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:26.287Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-8",
+          "speaker": "sara",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6855,7 +8455,83 @@
           "speaker": "narrator",
           "text": "They poured. Grain by grain. Maya's glass down to six. Dad's. Mom's. Teta's.",
           "ar": {
-            "text": "صاروا يصبّوا. حبة حبة. ساعة مايا نزلت لست. ساعة بابا. ساعة ماما. ساعة تيتا."
+            "text": "صاروا يصبّوا. حبة حبة. ساعة مايا نزلت لست. ساعة بابا. ساعة ماما. ساعة تيتا.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-9_v1.mp3",
+              "durationMs": 8163
+            },
+            "words": [
+              {
+                "text": "صاروا",
+                "startMs": 20,
+                "endMs": 313
+              },
+              {
+                "text": "يصبّوا.",
+                "startMs": 333,
+                "endMs": 959
+              },
+              {
+                "text": "حبة",
+                "startMs": 1484,
+                "endMs": 1797
+              },
+              {
+                "text": "حبة.",
+                "startMs": 1848,
+                "endMs": 2231
+              },
+              {
+                "text": "ساعة",
+                "startMs": 2757,
+                "endMs": 2998
+              },
+              {
+                "text": "مايا",
+                "startMs": 3059,
+                "endMs": 3250
+              },
+              {
+                "text": "نزلت",
+                "startMs": 3281,
+                "endMs": 3594
+              },
+              {
+                "text": "لست.",
+                "startMs": 3644,
+                "endMs": 4150
+              },
+              {
+                "text": "ساعة",
+                "startMs": 4594,
+                "endMs": 4846
+              },
+              {
+                "text": "بابا.",
+                "startMs": 4897,
+                "endMs": 5492
+              },
+              {
+                "text": "ساعة",
+                "startMs": 5825,
+                "endMs": 6097
+              },
+              {
+                "text": "ماما.",
+                "startMs": 6148,
+                "endMs": 6714
+              },
+              {
+                "text": "ساعة",
+                "startMs": 7047,
+                "endMs": 7330
+              },
+              {
+                "text": "تيتا.",
+                "startMs": 7360,
+                "endMs": 7935
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-9_v1.mp3",
@@ -6948,6 +8624,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:27.536Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-9",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -6962,7 +8647,53 @@
           "speaker": "narrator",
           "text": "Three fifty-seven. Sara's glass: six hours. Full.",
           "ar": {
-            "text": "تلاتة وسبعة وخمسين. ساعة سارة: ست ساعات. فُلّ."
+            "text": "تلاتة وسبعة وخمسين. ساعة سارة: ست ساعات. فُلّ.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-10_v1.mp3",
+              "durationMs": 4730
+            },
+            "words": [
+              {
+                "text": "تلاتة",
+                "startMs": 40,
+                "endMs": 353
+              },
+              {
+                "text": "وسبعة",
+                "startMs": 374,
+                "endMs": 646
+              },
+              {
+                "text": "وخمسين.",
+                "startMs": 666,
+                "endMs": 1262
+              },
+              {
+                "text": "ساعة",
+                "startMs": 1706,
+                "endMs": 2030
+              },
+              {
+                "text": "سارة:",
+                "startMs": 2059,
+                "endMs": 2494
+              },
+              {
+                "text": "ست",
+                "startMs": 2827,
+                "endMs": 3029
+              },
+              {
+                "text": "ساعات.",
+                "startMs": 3079,
+                "endMs": 3675
+              },
+              {
+                "text": "فُلّ.",
+                "startMs": 4008,
+                "endMs": 4503
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-10_v1.mp3",
@@ -7025,6 +8756,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:28.567Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-10",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7039,7 +8779,33 @@
           "speaker": "narrator",
           "text": "Then the footsteps reached their building.",
           "ar": {
-            "text": "وبعدين الخطوات وصلت عمارتهم."
+            "text": "وبعدين الخطوات وصلت عمارتهم.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-11_v1.mp3",
+              "durationMs": 2674
+            },
+            "words": [
+              {
+                "text": "وبعدين",
+                "startMs": 20,
+                "endMs": 585
+              },
+              {
+                "text": "الخطوات",
+                "startMs": 1030,
+                "endMs": 1454
+              },
+              {
+                "text": "وصلت",
+                "startMs": 1504,
+                "endMs": 1726
+              },
+              {
+                "text": "عمارتهم.",
+                "startMs": 1777,
+                "endMs": 2443
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-11_v1.mp3",
@@ -7097,6 +8863,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:29.555Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-11",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7111,7 +8886,58 @@
           "speaker": "narrator",
           "text": "Hum's hand slipped. A thin line of sand spilled on the floor.",
           "ar": {
-            "text": "إيد حم زلقت. خيط رفيع من الرمل انكبّ عالأرض."
+            "text": "إيد حم زلقت. خيط رفيع من الرمل انكبّ عالأرض.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-12_v1.mp3",
+              "durationMs": 4205
+            },
+            "words": [
+              {
+                "text": "إيد",
+                "startMs": 20,
+                "endMs": 222
+              },
+              {
+                "text": "حم",
+                "startMs": 283,
+                "endMs": 403
+              },
+              {
+                "text": "زلقت.",
+                "startMs": 475,
+                "endMs": 1110
+              },
+              {
+                "text": "خيط",
+                "startMs": 1494,
+                "endMs": 1747
+              },
+              {
+                "text": "رفيع",
+                "startMs": 1777,
+                "endMs": 2130
+              },
+              {
+                "text": "من",
+                "startMs": 2181,
+                "endMs": 2291
+              },
+              {
+                "text": "الرمل",
+                "startMs": 2332,
+                "endMs": 2696
+              },
+              {
+                "text": "انكبّ",
+                "startMs": 2938,
+                "endMs": 3412
+              },
+              {
+                "text": "عالأرض.",
+                "startMs": 3443,
+                "endMs": 4018
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-12_v1.mp3",
@@ -7199,6 +9025,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:30.733Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-12",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7213,7 +9048,33 @@
           "speaker": "hum",
           "text": "No. No, no, no…",
           "ar": {
-            "text": "لا. لا، لا، لا…"
+            "text": "لا. لا، لا، لا…",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-13_v1.mp3",
+              "durationMs": 2119
+            },
+            "words": [
+              {
+                "text": "لا.",
+                "startMs": 40,
+                "endMs": 394
+              },
+              {
+                "text": "لا،",
+                "startMs": 1100,
+                "endMs": 1272
+              },
+              {
+                "text": "لا،",
+                "startMs": 1312,
+                "endMs": 1423
+              },
+              {
+                "text": "لا...",
+                "startMs": 1454,
+                "endMs": 1898
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-13_v1.mp3",
@@ -7261,6 +9122,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:31.593Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-13",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7275,7 +9145,48 @@
           "speaker": "narrator",
           "text": "Five hours and fifty-nine minutes. One minute short.",
           "ar": {
-            "text": "خمس ساعات وتسعة وخمسين دقيقة. ناقصها دقيقة."
+            "text": "خمس ساعات وتسعة وخمسين دقيقة. ناقصها دقيقة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-14_v1.mp3",
+              "durationMs": 4130
+            },
+            "words": [
+              {
+                "text": "خمس",
+                "startMs": 40,
+                "endMs": 272
+              },
+              {
+                "text": "ساعات",
+                "startMs": 303,
+                "endMs": 747
+              },
+              {
+                "text": "وتسعة",
+                "startMs": 777,
+                "endMs": 1110
+              },
+              {
+                "text": "وخمسين",
+                "startMs": 1130,
+                "endMs": 1494
+              },
+              {
+                "text": "دقيقة.",
+                "startMs": 1535,
+                "endMs": 2100
+              },
+              {
+                "text": "ناقصها",
+                "startMs": 2807,
+                "endMs": 3291
+              },
+              {
+                "text": "دقيقة.",
+                "startMs": 3342,
+                "endMs": 3907
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-14_v1.mp3",
@@ -7343,6 +9254,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:32.507Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-14",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7357,7 +9277,28 @@
           "speaker": "narrator",
           "text": "The door handle turned.",
           "ar": {
-            "text": "ومسكة الباب… لفّت."
+            "text": "ومسكة الباب… لفّت.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c4-15_v1.mp3",
+              "durationMs": 2619
+            },
+            "words": [
+              {
+                "text": "ومسكة",
+                "startMs": 40,
+                "endMs": 444
+              },
+              {
+                "text": "الباب...",
+                "startMs": 495,
+                "endMs": 1040
+              },
+              {
+                "text": "لفّت.",
+                "startMs": 1747,
+                "endMs": 2393
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c4-15_v1.mp3",
@@ -7405,6 +9346,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:33.468Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c4-15",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7419,7 +9369,83 @@
           "speaker": "narrator",
           "text": "The Hourkeeper stepped inside. Taller than the ceiling should allow. It didn't look at faces. Only at glasses.",
           "ar": {
-            "text": "حارس الساعات فات جوّا. أطول من السقف. ما طلّع على ولا وجه. بس عالساعات."
+            "text": "حارس الساعات فات جوّا. أطول من السقف. ما طلّع على ولا وجه. بس عالساعات.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c5-1_v1.mp3",
+              "durationMs": 7437
+            },
+            "words": [
+              {
+                "text": "حارس",
+                "startMs": 46,
+                "endMs": 430
+              },
+              {
+                "text": "الساعات",
+                "startMs": 476,
+                "endMs": 952
+              },
+              {
+                "text": "فات",
+                "startMs": 1010,
+                "endMs": 1265
+              },
+              {
+                "text": "جوّا.",
+                "startMs": 1335,
+                "endMs": 1927
+              },
+              {
+                "text": "أطول",
+                "startMs": 2310,
+                "endMs": 2659
+              },
+              {
+                "text": "من",
+                "startMs": 2705,
+                "endMs": 2821
+              },
+              {
+                "text": "السقف.",
+                "startMs": 2879,
+                "endMs": 3564
+              },
+              {
+                "text": "ما",
+                "startMs": 3889,
+                "endMs": 4017
+              },
+              {
+                "text": "طلّع",
+                "startMs": 4098,
+                "endMs": 4470
+              },
+              {
+                "text": "على",
+                "startMs": 4493,
+                "endMs": 4690
+              },
+              {
+                "text": "ولا",
+                "startMs": 4841,
+                "endMs": 5016
+              },
+              {
+                "text": "وجه.",
+                "startMs": 5062,
+                "endMs": 5619
+              },
+              {
+                "text": "بس",
+                "startMs": 6002,
+                "endMs": 6200
+              },
+              {
+                "text": "عالساعات.",
+                "startMs": 6269,
+                "endMs": 7187
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c5-1_v1.mp3",
@@ -7537,6 +9563,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:34.717Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c5-1",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7551,7 +9586,63 @@
           "speaker": "narrator",
           "text": "Maya: six. Dad: six. Mom: six. Teta: six. Sara: six.",
           "ar": {
-            "text": "مايا: ستة. بابا: ستة. ماما: ستة. تيتا: ستة. سارة: ستة."
+            "text": "مايا: ستة. بابا: ستة. ماما: ستة. تيتا: ستة. سارة: ستة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c5-2_v1.mp3",
+              "durationMs": 10833
+            },
+            "words": [
+              {
+                "text": "مايا:",
+                "startMs": 45,
+                "endMs": 588
+              },
+              {
+                "text": "ستة.",
+                "startMs": 1085,
+                "endMs": 1593
+              },
+              {
+                "text": "بابا:",
+                "startMs": 2090,
+                "endMs": 2710
+              },
+              {
+                "text": "ستة.",
+                "startMs": 3208,
+                "endMs": 3773
+              },
+              {
+                "text": "ماما:",
+                "startMs": 4270,
+                "endMs": 4880
+              },
+              {
+                "text": "ستة.",
+                "startMs": 5252,
+                "endMs": 5862
+              },
+              {
+                "text": "تيتا:",
+                "startMs": 6449,
+                "endMs": 7105
+              },
+              {
+                "text": "ستة.",
+                "startMs": 7534,
+                "endMs": 8178
+              },
+              {
+                "text": "سارة:",
+                "startMs": 8765,
+                "endMs": 9420
+              },
+              {
+                "text": "ستة.",
+                "startMs": 10007,
+                "endMs": 10584
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c5-2_v1.mp3",
@@ -7629,6 +9720,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:35.970Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c5-2",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7643,7 +9743,33 @@
           "speaker": "narrator",
           "text": "It stopped at Hum's bed.",
           "ar": {
-            "text": "ووقف عند تخت حم."
+            "text": "ووقف عند تخت حم.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c5-3_v1.mp3",
+              "durationMs": 1759
+            },
+            "words": [
+              {
+                "text": "ووقف",
+                "startMs": 23,
+                "endMs": 476
+              },
+              {
+                "text": "عند",
+                "startMs": 569,
+                "endMs": 731
+              },
+              {
+                "text": "تخت",
+                "startMs": 755,
+                "endMs": 998
+              },
+              {
+                "text": "حم.",
+                "startMs": 1068,
+                "endMs": 1509
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c5-3_v1.mp3",
@@ -7696,6 +9822,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:36.952Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c5-3",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7710,7 +9845,98 @@
           "speaker": "narrator",
           "text": "Hum lay there with his eyes shut, pretending. But in this town, you can't pretend to sleep. The glass knows.",
           "ar": {
-            "text": "حم كان ممدّد وعيونه مسكّرة، عم يمثّل. بس بهاي الحارة، ما بتقدر تمثّل إنك نايم. الساعة بتعرف."
+            "text": "حم كان ممدّد وعيونه مسكّرة، عم يمثّل. بس بهاي الحارة، ما بتقدر تمثّل إنك نايم. الساعة بتعرف.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c5-4_v1.mp3",
+              "durationMs": 8622
+            },
+            "words": [
+              {
+                "text": "حم",
+                "startMs": 45,
+                "endMs": 251
+              },
+              {
+                "text": "كان",
+                "startMs": 331,
+                "endMs": 456
+              },
+              {
+                "text": "ممدّد",
+                "startMs": 490,
+                "endMs": 1004
+              },
+              {
+                "text": "وعيونه",
+                "startMs": 1210,
+                "endMs": 1586
+              },
+              {
+                "text": "مسكّرة،",
+                "startMs": 1609,
+                "endMs": 2327
+              },
+              {
+                "text": "عم",
+                "startMs": 2567,
+                "endMs": 2750
+              },
+              {
+                "text": "يمثّل.",
+                "startMs": 2784,
+                "endMs": 3400
+              },
+              {
+                "text": "بس",
+                "startMs": 3903,
+                "endMs": 4074
+              },
+              {
+                "text": "بهاي",
+                "startMs": 4119,
+                "endMs": 4324
+              },
+              {
+                "text": "الحارة،",
+                "startMs": 4347,
+                "endMs": 4975
+              },
+              {
+                "text": "ما",
+                "startMs": 5180,
+                "endMs": 5294
+              },
+              {
+                "text": "بتقدر",
+                "startMs": 5329,
+                "endMs": 5671
+              },
+              {
+                "text": "تمثّل",
+                "startMs": 5717,
+                "endMs": 6093
+              },
+              {
+                "text": "إنك",
+                "startMs": 6138,
+                "endMs": 6321
+              },
+              {
+                "text": "نايم.",
+                "startMs": 6390,
+                "endMs": 6834
+              },
+              {
+                "text": "الساعة",
+                "startMs": 7269,
+                "endMs": 7679
+              },
+              {
+                "text": "بتعرف.",
+                "startMs": 7702,
+                "endMs": 8363
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c5-4_v1.mp3",
@@ -7838,6 +10064,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:38.160Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c5-4",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7852,7 +10087,83 @@
           "speaker": "narrator",
           "text": "And then something happened that Hum didn't plan. He'd been awake for twenty-two hours. His body simply… gave up.",
           "ar": {
-            "text": "وبعدين صار إشي حم ما خطّطله. كان صاحي اتنين وعشرين ساعة. وجسمه ببساطة… استسلم."
+            "text": "وبعدين صار إشي حم ما خطّطله. كان صاحي اتنين وعشرين ساعة. وجسمه ببساطة… استسلم.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c5-5_v1.mp3",
+              "durationMs": 9097
+            },
+            "words": [
+              {
+                "text": "وبعدين",
+                "startMs": 46,
+                "endMs": 534
+              },
+              {
+                "text": "صار",
+                "startMs": 615,
+                "endMs": 836
+              },
+              {
+                "text": "إشي",
+                "startMs": 894,
+                "endMs": 1219
+              },
+              {
+                "text": "حم",
+                "startMs": 1312,
+                "endMs": 1556
+              },
+              {
+                "text": "ما",
+                "startMs": 1625,
+                "endMs": 1707
+              },
+              {
+                "text": "خطّطله.",
+                "startMs": 1788,
+                "endMs": 2508
+              },
+              {
+                "text": "كان",
+                "startMs": 3204,
+                "endMs": 3471
+              },
+              {
+                "text": "صاحي",
+                "startMs": 3553,
+                "endMs": 4029
+              },
+              {
+                "text": "اتنين",
+                "startMs": 4063,
+                "endMs": 4435
+              },
+              {
+                "text": "وعشرين",
+                "startMs": 4493,
+                "endMs": 4876
+              },
+              {
+                "text": "ساعة.",
+                "startMs": 4946,
+                "endMs": 5503
+              },
+              {
+                "text": "وجسمه",
+                "startMs": 6014,
+                "endMs": 6455
+              },
+              {
+                "text": "ببساطة...",
+                "startMs": 6502,
+                "endMs": 7605
+              },
+              {
+                "text": "استسلم.",
+                "startMs": 8046,
+                "endMs": 8847
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c5-5_v1.mp3",
@@ -7975,6 +10286,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:39.449Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c5-5",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -7989,7 +10309,43 @@
           "speaker": "narrator",
           "text": "He fell asleep. Really asleep. For one minute.",
           "ar": {
-            "text": "نام. نام عن جد. دقيقة وحدة."
+            "text": "نام. نام عن جد. دقيقة وحدة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c5-6_v1.mp3",
+              "durationMs": 3640
+            },
+            "words": [
+              {
+                "text": "نام.",
+                "startMs": 23,
+                "endMs": 476
+              },
+              {
+                "text": "نام",
+                "startMs": 1173,
+                "endMs": 1393
+              },
+              {
+                "text": "عن",
+                "startMs": 1451,
+                "endMs": 1533
+              },
+              {
+                "text": "جد.",
+                "startMs": 1602,
+                "endMs": 2090
+              },
+              {
+                "text": "دقيقة",
+                "startMs": 2415,
+                "endMs": 2844
+              },
+              {
+                "text": "وحدة.",
+                "startMs": 2879,
+                "endMs": 3390
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c5-6_v1.mp3",
@@ -8057,6 +10413,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:40.366Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c5-6",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8071,7 +10436,43 @@
           "speaker": "narrator",
           "text": "And one grain of silver sand fell into his glass.",
           "ar": {
-            "text": "وحبة رمل فضي وحدة… وقعت بساعته."
+            "text": "وحبة رمل فضي وحدة… وقعت بساعته.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c5-7_v1.mp3",
+              "durationMs": 3660
+            },
+            "words": [
+              {
+                "text": "وحبة",
+                "startMs": 40,
+                "endMs": 444
+              },
+              {
+                "text": "رمل",
+                "startMs": 495,
+                "endMs": 707
+              },
+              {
+                "text": "فضي",
+                "startMs": 757,
+                "endMs": 1080
+              },
+              {
+                "text": "وحدة...",
+                "startMs": 1161,
+                "endMs": 1616
+              },
+              {
+                "text": "وقعت",
+                "startMs": 2443,
+                "endMs": 2777
+              },
+              {
+                "text": "بساعته.",
+                "startMs": 2817,
+                "endMs": 3432
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c5-7_v1.mp3",
@@ -8149,6 +10550,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:41.261Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c5-7",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8163,7 +10573,43 @@
           "speaker": "narrator",
           "text": "Six hours. The Hourkeeper turned around. And walked away.",
           "ar": {
-            "text": "ست ساعات. حارس الساعات لفّ. ومشي."
+            "text": "ست ساعات. حارس الساعات لفّ. ومشي.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c5-8_v1.mp3",
+              "durationMs": 4000
+            },
+            "words": [
+              {
+                "text": "ست",
+                "startMs": 46,
+                "endMs": 244
+              },
+              {
+                "text": "ساعات.",
+                "startMs": 302,
+                "endMs": 882
+              },
+              {
+                "text": "حارس",
+                "startMs": 1324,
+                "endMs": 1672
+              },
+              {
+                "text": "الساعات",
+                "startMs": 1730,
+                "endMs": 2125
+              },
+              {
+                "text": "لفّ.",
+                "startMs": 2194,
+                "endMs": 2624
+              },
+              {
+                "text": "ومشي.",
+                "startMs": 3135,
+                "endMs": 3750
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c5-8_v1.mp3",
@@ -8236,6 +10682,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:42.240Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c5-8",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8250,7 +10705,63 @@
           "speaker": "narrator",
           "text": "At seven, Hum walked into the exam hall on one hour of sleep.",
           "ar": {
-            "text": "الساعة سبعة، حم فات قاعة الامتحان على ساعة نوم وحدة."
+            "text": "الساعة سبعة، حم فات قاعة الامتحان على ساعة نوم وحدة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-1_v1.mp3",
+              "durationMs": 4398
+            },
+            "words": [
+              {
+                "text": "الساعة",
+                "startMs": 20,
+                "endMs": 434
+              },
+              {
+                "text": "سبعة،",
+                "startMs": 464,
+                "endMs": 979
+              },
+              {
+                "text": "حم",
+                "startMs": 1262,
+                "endMs": 1434
+              },
+              {
+                "text": "فات",
+                "startMs": 1494,
+                "endMs": 1656
+              },
+              {
+                "text": "قاعة",
+                "startMs": 1717,
+                "endMs": 1929
+              },
+              {
+                "text": "الامتحان",
+                "startMs": 1969,
+                "endMs": 2534
+              },
+              {
+                "text": "على",
+                "startMs": 2978,
+                "endMs": 3160
+              },
+              {
+                "text": "ساعة",
+                "startMs": 3210,
+                "endMs": 3473
+              },
+              {
+                "text": "نوم",
+                "startMs": 3523,
+                "endMs": 3736
+              },
+              {
+                "text": "وحدة.",
+                "startMs": 3796,
+                "endMs": 4180
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-1_v1.mp3",
@@ -8343,6 +10854,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:43.221Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-1",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8357,7 +10877,118 @@
           "speaker": "narrator",
           "text": "He remembered almost nothing he'd studied at two in the morning. Because sleep is when your brain saves what you learned.",
           "ar": {
-            "text": "ما تذكّر تقريباً ولا إشي من اللي درسه الساعة تنتين بالليل. لأنه النوم هو الوقت اللي مخّك بيحفظ فيه اللي تعلّمته."
+            "text": "ما تذكّر تقريباً ولا إشي من اللي درسه الساعة تنتين بالليل. لأنه النوم هو الوقت اللي مخّك بيحفظ فيه اللي تعلّمته.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-2_v1.mp3",
+              "durationMs": 8592
+            },
+            "words": [
+              {
+                "text": "ما",
+                "startMs": 20,
+                "endMs": 142
+              },
+              {
+                "text": "تذكّر",
+                "startMs": 222,
+                "endMs": 556
+              },
+              {
+                "text": "تقريباً",
+                "startMs": 616,
+                "endMs": 1100
+              },
+              {
+                "text": "ولا",
+                "startMs": 1282,
+                "endMs": 1484
+              },
+              {
+                "text": "إشي",
+                "startMs": 1504,
+                "endMs": 1696
+              },
+              {
+                "text": "من",
+                "startMs": 1737,
+                "endMs": 1817
+              },
+              {
+                "text": "اللي",
+                "startMs": 1848,
+                "endMs": 1958
+              },
+              {
+                "text": "درسه",
+                "startMs": 1999,
+                "endMs": 2413
+              },
+              {
+                "text": "الساعة",
+                "startMs": 2857,
+                "endMs": 3352
+              },
+              {
+                "text": "تنتين",
+                "startMs": 3453,
+                "endMs": 3806
+              },
+              {
+                "text": "بالليل.",
+                "startMs": 3857,
+                "endMs": 4341
+              },
+              {
+                "text": "لأنه",
+                "startMs": 5048,
+                "endMs": 5280
+              },
+              {
+                "text": "النوم",
+                "startMs": 5300,
+                "endMs": 5613
+              },
+              {
+                "text": "هو",
+                "startMs": 5683,
+                "endMs": 5805
+              },
+              {
+                "text": "الوقت",
+                "startMs": 5856,
+                "endMs": 6128
+              },
+              {
+                "text": "اللي",
+                "startMs": 6169,
+                "endMs": 6259
+              },
+              {
+                "text": "مخّك",
+                "startMs": 6290,
+                "endMs": 6562
+              },
+              {
+                "text": "بيحفظ",
+                "startMs": 6643,
+                "endMs": 7006
+              },
+              {
+                "text": "فيه",
+                "startMs": 7067,
+                "endMs": 7370
+              },
+              {
+                "text": "اللي",
+                "startMs": 7521,
+                "endMs": 7763
+              },
+              {
+                "text": "تعلّمته.",
+                "startMs": 7794,
+                "endMs": 8359
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-2_v1.mp3",
@@ -8490,6 +11121,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:44.423Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-2",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8504,7 +11144,28 @@
           "speaker": "narrator",
           "text": "He passed anyway. By one point.",
           "ar": {
-            "text": "ونجح. بعلامة وحدة."
+            "text": "ونجح. بعلامة وحدة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-3_v1.mp3",
+              "durationMs": 2491
+            },
+            "words": [
+              {
+                "text": "ونجح.",
+                "startMs": 46,
+                "endMs": 673
+              },
+              {
+                "text": "بعلامة",
+                "startMs": 1277,
+                "endMs": 1695
+              },
+              {
+                "text": "وحدة.",
+                "startMs": 1718,
+                "endMs": 2241
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-3_v1.mp3",
@@ -8562,6 +11223,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:45.248Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-3",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8576,7 +11246,53 @@
           "speaker": "sara",
           "text": "One point. You almost got taken for one point.",
           "ar": {
-            "text": "علامة وحدة. كنت رح تنوخذ عشان علامة وحدة."
+            "text": "علامة وحدة. كنت رح تنوخذ عشان علامة وحدة.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-4_v1.mp3",
+              "durationMs": 3421
+            },
+            "words": [
+              {
+                "text": "علامة",
+                "startMs": 40,
+                "endMs": 353
+              },
+              {
+                "text": "وحدة.",
+                "startMs": 383,
+                "endMs": 848
+              },
+              {
+                "text": "كنت",
+                "startMs": 1231,
+                "endMs": 1454
+              },
+              {
+                "text": "رح",
+                "startMs": 1504,
+                "endMs": 1585
+              },
+              {
+                "text": "تنوخذ",
+                "startMs": 1636,
+                "endMs": 2070
+              },
+              {
+                "text": "عشان",
+                "startMs": 2120,
+                "endMs": 2372
+              },
+              {
+                "text": "علامة",
+                "startMs": 2423,
+                "endMs": 2676
+              },
+              {
+                "text": "وحدة.",
+                "startMs": 2705,
+                "endMs": 3190
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-4_v1.mp3",
@@ -8649,6 +11365,15 @@
           "speaker": "sara",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:46.090Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-4",
+          "speaker": "sara",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8663,7 +11388,48 @@
           "speaker": "hum",
           "text": "You almost got taken for my exam fee.",
           "ar": {
-            "text": "وإنتِ كنتِ رح تنوخذي عشان رسوم امتحاني."
+            "text": "وإنتِ كنتِ رح تنوخذي عشان رسوم امتحاني.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-5_v1.mp3",
+              "durationMs": 2691
+            },
+            "words": [
+              {
+                "text": "وإنتِ",
+                "startMs": 10,
+                "endMs": 283
+              },
+              {
+                "text": "كنتِ",
+                "startMs": 333,
+                "endMs": 565
+              },
+              {
+                "text": "رح",
+                "startMs": 596,
+                "endMs": 697
+              },
+              {
+                "text": "تنوخذي",
+                "startMs": 747,
+                "endMs": 1242
+              },
+              {
+                "text": "عشان",
+                "startMs": 1303,
+                "endMs": 1524
+              },
+              {
+                "text": "رسوم",
+                "startMs": 1575,
+                "endMs": 1837
+              },
+              {
+                "text": "امتحاني.",
+                "startMs": 1877,
+                "endMs": 2473
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-5_v1.mp3",
@@ -8731,6 +11497,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:46.901Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-5",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8745,7 +11520,18 @@
           "speaker": "sara",
           "text": "…Fair.",
           "ar": {
-            "text": "…صح."
+            "text": "…صح.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-6_v1.mp3",
+              "durationMs": 1445
+            },
+            "words": [
+              {
+                "text": "...صح.",
+                "startMs": 40,
+                "endMs": 1222
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-6_v1.mp3",
@@ -8778,6 +11564,15 @@
           "speaker": "sara",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:47.623Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-6",
+          "speaker": "sara",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8792,7 +11587,68 @@
           "speaker": "narrator",
           "text": "That night, for the first time in a week, every glass in their home filled all the way up.",
           "ar": {
-            "text": "هديك الليلة، لأول مرة من أسبوع، كل ساعة ببيتهم تعبّت للآخر."
+            "text": "هديك الليلة، لأول مرة من أسبوع، كل ساعة ببيتهم تعبّت للآخر.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-7_v1.mp3",
+              "durationMs": 5471
+            },
+            "words": [
+              {
+                "text": "هديك",
+                "startMs": 44,
+                "endMs": 387
+              },
+              {
+                "text": "الليلة،",
+                "startMs": 454,
+                "endMs": 963
+              },
+              {
+                "text": "لأول",
+                "startMs": 1328,
+                "endMs": 1693
+              },
+              {
+                "text": "مرة",
+                "startMs": 1749,
+                "endMs": 1959
+              },
+              {
+                "text": "من",
+                "startMs": 1981,
+                "endMs": 2081
+              },
+              {
+                "text": "أسبوع،",
+                "startMs": 2115,
+                "endMs": 2778
+              },
+              {
+                "text": "كل",
+                "startMs": 3088,
+                "endMs": 3277
+              },
+              {
+                "text": "ساعة",
+                "startMs": 3332,
+                "endMs": 3597
+              },
+              {
+                "text": "ببيتهم",
+                "startMs": 3619,
+                "endMs": 4029
+              },
+              {
+                "text": "تعبّت",
+                "startMs": 4173,
+                "endMs": 4550
+              },
+              {
+                "text": "للآخر.",
+                "startMs": 4615,
+                "endMs": 5225
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-7_v1.mp3",
@@ -8915,6 +11771,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:48.555Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-7",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -8929,7 +11794,118 @@
           "speaker": "narrator",
           "text": "By the way, real teenagers need eight to ten hours of sleep. Here, six keeps you alive. Everywhere else, it just keeps you tired.",
           "ar": {
-            "text": "وعلى فكرة، المراهقين بالحقيقة بحتاجوا من تمن لعشر ساعات نوم. هون، الست ساعات بتخلّيك عايش. بأي مكان تاني، بتخلّيك تعبان وبس."
+            "text": "وعلى فكرة، المراهقين بالحقيقة بحتاجوا من تمن لعشر ساعات نوم. هون، الست ساعات بتخلّيك عايش. بأي مكان تاني، بتخلّيك تعبان وبس.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-8_v1.mp3",
+              "durationMs": 11035
+            },
+            "words": [
+              {
+                "text": "وعلى",
+                "startMs": 40,
+                "endMs": 263
+              },
+              {
+                "text": "فكرة،",
+                "startMs": 303,
+                "endMs": 747
+              },
+              {
+                "text": "المراهقين",
+                "startMs": 1130,
+                "endMs": 1706
+              },
+              {
+                "text": "بالحقيقة",
+                "startMs": 1747,
+                "endMs": 2363
+              },
+              {
+                "text": "بحتاجوا",
+                "startMs": 2696,
+                "endMs": 3130
+              },
+              {
+                "text": "من",
+                "startMs": 3150,
+                "endMs": 3241
+              },
+              {
+                "text": "تمن",
+                "startMs": 3291,
+                "endMs": 3493
+              },
+              {
+                "text": "لعشر",
+                "startMs": 3543,
+                "endMs": 3817
+              },
+              {
+                "text": "ساعات",
+                "startMs": 3867,
+                "endMs": 4119
+              },
+              {
+                "text": "نوم.",
+                "startMs": 4180,
+                "endMs": 4563
+              },
+              {
+                "text": "هون،",
+                "startMs": 5088,
+                "endMs": 5543
+              },
+              {
+                "text": "الست",
+                "startMs": 5876,
+                "endMs": 6148
+              },
+              {
+                "text": "ساعات",
+                "startMs": 6209,
+                "endMs": 6491
+              },
+              {
+                "text": "بتخلّيك",
+                "startMs": 6542,
+                "endMs": 6946
+              },
+              {
+                "text": "عايش.",
+                "startMs": 7047,
+                "endMs": 7632
+              },
+              {
+                "text": "بأي",
+                "startMs": 8238,
+                "endMs": 8420
+              },
+              {
+                "text": "مكان",
+                "startMs": 8460,
+                "endMs": 8733
+              },
+              {
+                "text": "تاني،",
+                "startMs": 8793,
+                "endMs": 9369
+              },
+              {
+                "text": "بتخلّيك",
+                "startMs": 9520,
+                "endMs": 9894
+              },
+              {
+                "text": "تعبان",
+                "startMs": 9954,
+                "endMs": 10277
+              },
+              {
+                "text": "وبس.",
+                "startMs": 10297,
+                "endMs": 10812
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-8_v1.mp3",
@@ -9077,6 +12053,15 @@
           "speaker": "narrator",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:50.111Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-8",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -9091,7 +12076,58 @@
           "speaker": "hum",
           "text": "So… how many hours did you sleep last night? Be honest. The glass knows.",
           "ar": {
-            "text": "طيب… إنت قديش نمت مبارح؟ احكي الصدق. الساعة بتعرف."
+            "text": "طيب… إنت قديش نمت مبارح؟ احكي الصدق. الساعة بتعرف.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-9_v1.mp3",
+              "durationMs": 5458
+            },
+            "words": [
+              {
+                "text": "طيب...",
+                "startMs": 20,
+                "endMs": 565
+              },
+              {
+                "text": "إنت",
+                "startMs": 1171,
+                "endMs": 1383
+              },
+              {
+                "text": "قديش",
+                "startMs": 1413,
+                "endMs": 1717
+              },
+              {
+                "text": "نمت",
+                "startMs": 1767,
+                "endMs": 1918
+              },
+              {
+                "text": "مبارح؟",
+                "startMs": 1999,
+                "endMs": 2575
+              },
+              {
+                "text": "احكي",
+                "startMs": 3018,
+                "endMs": 3261
+              },
+              {
+                "text": "الصدق.",
+                "startMs": 3291,
+                "endMs": 3796
+              },
+              {
+                "text": "الساعة",
+                "startMs": 4402,
+                "endMs": 4704
+              },
+              {
+                "text": "بتعرف.",
+                "startMs": 4735,
+                "endMs": 5330
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-9_v1.mp3",
@@ -9189,6 +12225,15 @@
           "speaker": "hum",
           "version": 1,
           "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:51.197Z",
+          "what": "voice-line",
+          "lang": "ar",
+          "line": "c6-9",
+          "speaker": "hum",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
         }
       ]
     },
@@ -9203,7 +12248,48 @@
           "speaker": "narrator",
           "text": "Subscribe. Tonight, the Hourkeeper is checking your street.",
           "ar": {
-            "text": "اشترك. الليلة، حارس الساعات عم يفحص شارعكم."
+            "text": "اشترك. الليلة، حارس الساعات عم يفحص شارعكم.",
+            "audio": {
+              "file": "episodes/episode-001-hourkeeper/audio/ar/c6-10_v1.mp3",
+              "durationMs": 4608
+            },
+            "words": [
+              {
+                "text": "اشترك.",
+                "startMs": 20,
+                "endMs": 727
+              },
+              {
+                "text": "الليلة،",
+                "startMs": 1110,
+                "endMs": 1848
+              },
+              {
+                "text": "حارس",
+                "startMs": 2030,
+                "endMs": 2352
+              },
+              {
+                "text": "الساعات",
+                "startMs": 2403,
+                "endMs": 2998
+              },
+              {
+                "text": "عم",
+                "startMs": 3241,
+                "endMs": 3392
+              },
+              {
+                "text": "يفحص",
+                "startMs": 3453,
+                "endMs": 3705
+              },
+              {
+                "text": "شارعكم.",
+                "startMs": 3756,
+                "endMs": 4391
+              }
+            ]
           },
           "audio": {
             "file": "episodes/episode-001-hourkeeper/audio/en/c6-10_v1.mp3",
@@ -9267,6 +12353,15 @@
           "at": "2026-12-17T21:02:57.491Z",
           "what": "voice-line",
           "lang": "en",
+          "line": "c6-10",
+          "speaker": "narrator",
+          "version": 1,
+          "model": "eleven_multilingual_v2"
+        },
+        {
+          "at": "2026-12-18T13:39:52.059Z",
+          "what": "voice-line",
+          "lang": "ar",
           "line": "c6-10",
           "speaker": "narrator",
           "version": 1,
