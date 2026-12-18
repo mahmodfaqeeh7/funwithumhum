@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {lineOffsets, timeline, TRANSITION_FRAMES} from '../src/lib/manifest.ts';
 import {pickEpisode} from './lib/episode.mjs';
 import {displayWords} from '../src/lib/displayWords.ts';
+import {storyTimeline} from '../src/lib/storyTimeline.ts';
 
 const ep = pickEpisode();
 const m = JSON.parse(fs.readFileSync(`episodes/${ep.id}/manifest.json`, 'utf8'));
@@ -37,6 +38,31 @@ const paginate = (words, maxWords = 6, maxMs = 2600) => {
 
 const cuesBy = {en: [], ar: []};
 const chapters = [];
+// Story episodes (timing.json): one slot per line = longer of EN/AR, both tracks start together.
+const timingFile = `episodes/${ep.id}/timing.json`;
+if (fs.existsSync(timingFile)) {
+  const {lines} = storyTimeline(m, JSON.parse(fs.readFileSync(timingFile, 'utf8')), fps);
+  const chapterOf = Object.fromEntries(m.scenes.flatMap((s) => s.lines.map((l) => [l.id, s.chapter])));
+  let last = null;
+  for (const x of lines) {
+    const ch = chapterOf[x.line.id];
+    if (ch !== last) { chapters.push({ms: x.startMs, name: ch}); last = ch; }
+    for (const [lang, words] of [['en', x.line.words], ['ar', x.line.ar?.words]]) {
+      if (!words?.length) continue;
+      for (const p of paginate(displayWords(words, lang))) cuesBy[lang].push({a: x.startMs + p[0].startMs, b: x.startMs + p[p.length - 1].endMs + 150, t: p.map((w) => w.text).join(' ')});
+    }
+  }
+  chapters[0].ms = 0; chapters[0].name = chapters[0].name || 'Cold open';
+  for (const [lang, cues] of Object.entries(cuesBy)) {
+    if (!cues.length) continue;
+    for (let i = 0; i < cues.length - 1; i++) cues[i].b = Math.min(cues[i].b, cues[i + 1].a - 20);
+    fs.writeFileSync(`${out}/subtitles.${lang}.srt`, cues.map((c, i) => `${i + 1}\n${ts(c.a)} --> ${ts(c.b)}\n${c.t}\n`).join('\n'));
+    console.log(`✅ ${cues.length} ${lang} cues → ${out}/subtitles.${lang}.srt`);
+  }
+  fs.writeFileSync(`${out}/chapters.txt`, chapters.map((c) => `${yt(c.ms)} ${c.name}`).join('\n') + '\n');
+  console.log(`✅ ${chapters.length} chapters → ${out}/chapters.txt`);
+  process.exit(0);
+}
 for (const x of tl) {
   const s = byId[x.id];
   if (!s) continue;
