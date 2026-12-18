@@ -17,7 +17,7 @@ type W = {text: string; startMs: number; endMs: number};
 export const soloTimeline = (m: Manifest) => {
   let t = LEAD_MS;
   const lines = m.scenes.flatMap((s) => s.lines).map((l) => {
-    const dur = l.audio?.durationMs ?? Math.round([...l.text].length * 72);
+    const dur = Math.max(l.audio?.durationMs ?? Math.round([...l.text].length * 72), l.ar?.audio?.durationMs ?? 0); // longer of EN/AR
     const words: W[] = l.words ?? (() => {
       const ws = l.text.split(/\s+/); const per = dur / ws.length;
       return ws.map((w, i) => ({text: w, startMs: Math.round(i * per), endMs: Math.round((i + 0.9) * per)}));

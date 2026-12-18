@@ -66,7 +66,7 @@ for (const [i, {s, l}] of todo.entries()) {
   let tempo = 1;
   if (LANG !== 'en') {
     const dur = ms(wav), en = l.audio.durationMs, max = LC.fit?.maxTempo ?? 1.15;
-    if (dur > en) { tempo = Math.min(dur / en, max); if (dur / en > max) fitWarn.push(`${l.id} (${Math.round((dur / en) * 100 - 100)}% too long → shorten the Arabic)`); }
+    if (dur > en) { tempo = Math.min(dur / en, max); if (dur / en > max) fitWarn.push(`${l.id} (+${((dur / max - en) / 1000).toFixed(1)}s)`); }
   }
   const rel = path.posix.join('episodes', EP, 'audio', LANG, `${l.id}_v${ver}.mp3`);
   const gain = -16 - lufs(wav);
@@ -79,5 +79,5 @@ for (const [i, {s, l}] of todo.entries()) {
   console.log(`   ✅ ${String(i + 1).padStart(2)}/${todo.length} ${l.id} ${(l.speaker ?? 'narrator').padEnd(8)} ${(target.audio.durationMs / 1000).toFixed(1)}s${tempo > 1 ? ` (fitted ×${tempo.toFixed(2)})` : ''}`);
 }
 const c = logCredits(`${EP} ${LANG} lines`, used, D.model);
-if (fitWarn.length) console.log(`\n⛔ Arabic lines too long for their English line:\n   ${fitWarn.join('\n   ')}`);
+if (fitWarn.length) console.log(`\nℹ️  Arabic longer than English even at 1.15× — the picture waits for it (no action needed):\n   ${fitWarn.join(' · ')}`);
 console.log(`\nDone. ${used} chars ≈ ${c.credits} credits (channel this month: ${c.month}/${c.budget}).`);

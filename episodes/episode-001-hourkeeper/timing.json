@@ -1,0 +1,7 @@
+{
+  "note": "Story timing: lead-in, gap between lines, extra silence after some lines (ms). Each line lasts as long as the LONGER of its EN/AR clip.",
+  "leadMs": 300,
+  "gapMs": 300,
+  "introMinMs": 5200,
+  "pauses": {"c0-5": 600, "c0-7": 900, "c1-12": 700, "c2-9": 800, "c3-7": 700, "c3-13": 800, "c4-11": 600, "c4-14": 500, "c4-15": 1400, "c5-6": 900, "c5-7": 900, "c5-8": 800, "c6-6": 500}
+}

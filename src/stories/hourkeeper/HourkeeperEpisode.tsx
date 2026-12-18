@@ -18,29 +18,12 @@ import {at, kf, talkFrom} from '../story';
 import {ClockCard, Hourkeeper} from './props';
 import {Bakery, BedroomHum, BedroomSara, DoorClose, ExamHall, GlassWall} from './sets';
 import manifestJson from '../../../episodes/episode-001-hourkeeper/manifest.json';
+import timingJson from '../../../episodes/episode-001-hourkeeper/timing.json';
+import {storyTimeline, Timing} from '../../lib/storyTimeline';
 
 export const EP001 = manifestJson as unknown as Manifest;
 const FPS = 30;
-const LEAD = 300, GAP = 300;
-/** extra silence after a line (ms) — the thriller breathes */
-const PAUSE: Record<string, number> = {'c0-5': 600, 'c0-7': 900, 'c1-12': 700, 'c2-9': 800, 'c3-7': 700, 'c3-13': 800, 'c4-11': 600, 'c4-14': 500, 'c4-15': 1400, 'c5-6': 900, 'c5-7': 900, 'c5-8': 800, 'c6-6': 500};
-const INTRO_MIN_MS = 5200;
-
-export const hourkeeperTimeline = (m: Manifest) => {
-  let t = LEAD;
-  const lines = m.scenes.flatMap((s) => s.lines).map((l) => {
-    let dur = l.audio?.durationMs ?? Math.round([...l.text].length * 72);
-    if (l.id === 'c0-8') dur = Math.max(dur, INTRO_MIN_MS);
-    const words = l.words ?? (() => {
-      const ws = l.text.split(/\s+/); const per = dur / ws.length;
-      return ws.map((w, i) => ({text: w, startMs: Math.round(i * per), endMs: Math.round((i + 0.9) * per)}));
-    })();
-    const o = {line: l, startMs: t, dur, words};
-    t += dur + GAP + (PAUSE[l.id] ?? 0);
-    return o;
-  });
-  return {lines, totalFrames: Math.ceil(((t + 1500) / 1000) * FPS)};
-};
+export const hourkeeperTimeline = (m: Manifest) => storyTimeline(m, timingJson as Timing, FPS);
 
 const Actor: React.FC<{who: string; x: number; y: number; size: number; expression?: Expression; pose?: Pose; turn?: number; talk?: number; sleep?: boolean;
   look?: {x: number; y: number}; tilt?: number; walk?: number; flip?: boolean; extras?: boolean; light?: {x?: number; strength?: number; rim?: string}; style?: React.CSSProperties}> = ({x, y, size, style, ...p}) => (
