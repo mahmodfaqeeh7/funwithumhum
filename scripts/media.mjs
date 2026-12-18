@@ -12,7 +12,7 @@ import {pickEpisode} from './lib/episode.mjs';
 const REPO = process.env.MEDIA_REPO || 'mahmodfaqeeh7/humhum-media';
 const ep = pickEpisode();
 const tag = ep.id;
-const run = (cmd, args, opts = {}) => spawnSync(cmd, args, {stdio: opts.quiet ? 'pipe' : 'inherit', shell: process.platform === 'win32', encoding: 'utf8'});
+const run = (cmd, args, opts = {}) => spawnSync(cmd, args, {stdio: opts.quiet ? 'pipe' : 'inherit', encoding: 'utf8'});
 if (run('gh', ['--version'], {quiet: true}).status !== 0) {
   console.error('⛔ GitHub CLI missing →  winget install GitHub.cli   then   gh auth login'); process.exit(1);
 }
