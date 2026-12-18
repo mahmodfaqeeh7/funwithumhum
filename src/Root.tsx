@@ -17,6 +17,7 @@ import {ExpressionSheet, FamilySheet, PoseSheet} from './cast/CastSheet';
 import {BuildTest, BUILD_TEST_FRAMES} from './BuildTest';
 import {LightsShort, SOLO001} from './stories/LightsShort';
 import {soloTimeline} from './board/solo';
+import {Avatar} from './brand/Avatar';
 import {END_CARD, PartClip, PartProps} from './stories/PartClip';
 import {EP001, HourkeeperEpisode, hourkeeperFrames} from './stories/hourkeeper/HourkeeperEpisode';
 import {HomeTest, LIFE_SCENE, LIFE_TEST_FRAMES, LifeTest, StreetTest} from './LifeTest';
@@ -57,6 +58,9 @@ export const Root: React.FC = () => (
       <Composition id="StreetTest" component={StreetTest} durationInFrames={LIFE_SCENE} fps={30} width={1920} height={1080} defaultProps={{tod: 'night' as const}} />
     </Folder>
     <Folder name="Brand">
+      {(['sunburst', 'night', 'cream'] as const).map((v) => (
+        <Composition key={v} id={`Avatar-${v}`} component={Avatar} durationInFrames={1} fps={30} width={1024} height={1024} defaultProps={{variant: v}} />
+      ))}
       <Composition id="Intro" component={Intro} durationInFrames={INTRO_FRAMES} fps={30} width={1920} height={1080} defaultProps={{lang: 'en' as const, art: 'toon' as const}} />
       <Composition id="Outro" component={Outro} durationInFrames={OUTRO_FRAMES} fps={30} width={1920} height={1080} defaultProps={{lang: 'en' as const, art: 'toon' as const}} />
       <Composition id="LowerThird" component={LowerThird} durationInFrames={150} fps={30} width={1920} height={1080}
