@@ -23,3 +23,24 @@ export const storyTimeline = (m: Manifest, t: Timing, fps = 30) => {
   });
   return {lines, totalFrames: Math.ceil(((ms + 1500) / 1000) * fps)};
 };
+
+/** Split a story into vertical parts at chapter starts: merge chapters until a part is ≥ minS, never over maxS; a tiny last part joins the previous one. */
+export const planParts = (m: Manifest, t: Timing, fps = 30, minS = 60, maxS = 170) => {
+  const {lines, totalFrames} = storyTimeline(m, t, fps);
+  const chapterOf = Object.fromEntries(m.scenes.flatMap((s) => s.lines.map((l) => [l.id, s.chapter])));
+  const starts: number[] = [];
+  let lastCh: string | undefined;
+  for (const l of lines) {
+    const c = chapterOf[l.line.id];
+    if (c !== lastCh) { starts.push(starts.length ? Math.round((l.startMs / 1000) * fps) - 6 : 0); lastCh = c; }
+  }
+  starts.push(totalFrames);
+  const parts: {from: number; to: number}[] = [];
+  let a = 0;
+  for (let i = 1; i < starts.length; i++) {
+    const b = starts[i], next = starts[i + 1];
+    if ((b - a) / fps >= minS || i === starts.length - 1 || (next !== undefined && (next - a) / fps > maxS)) { parts.push({from: a, to: b}); a = b; }
+  }
+  if (parts.length > 1 && (parts[parts.length - 1].to - parts[parts.length - 1].from) / fps < 35) { const x = parts.pop()!; parts[parts.length - 1].to = x.to; }
+  return parts;
+};

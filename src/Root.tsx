@@ -17,6 +17,7 @@ import {ExpressionSheet, FamilySheet, PoseSheet} from './cast/CastSheet';
 import {BuildTest, BUILD_TEST_FRAMES} from './BuildTest';
 import {LightsShort, SOLO001} from './stories/LightsShort';
 import {soloTimeline} from './board/solo';
+import {END_CARD, PartClip, PartProps} from './stories/PartClip';
 import {EP001, HourkeeperEpisode, hourkeeperFrames} from './stories/hourkeeper/HourkeeperEpisode';
 import {HomeTest, LIFE_SCENE, LIFE_TEST_FRAMES, LifeTest, StreetTest} from './LifeTest';
 
@@ -39,6 +40,11 @@ export const Root: React.FC = () => (
           <Composition id={`Poses-${st}`} component={PoseSheet} durationInFrames={120} fps={30} width={1920} height={1080} defaultProps={{style: st, who: 'hum'}} />
         </Folder>
       ))}
+    </Folder>
+    <Folder name="Parts">
+      <Composition id="Part" component={PartClip} fps={30} width={1080} height={1920} durationInFrames={300}
+        defaultProps={{episode: 'episode-001-hourkeeper', part: 1, parts: 4, from: 0, to: 600, lang: 'en'} satisfies PartProps}
+        calculateMetadata={({props}) => ({durationInFrames: props.to - props.from + END_CARD})} />
     </Folder>
     <Folder name="Solo">
       <Composition id="Solo001" component={LightsShort} fps={30} width={1080} height={1920} durationInFrames={300}

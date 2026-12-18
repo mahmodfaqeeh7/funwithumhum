@@ -24,7 +24,8 @@
     "voice:check": "node scripts/voice-check.mjs",
     "stills": "remotion still src/index.ts Family-toon out/family-toon.png --frame=30 && remotion still src/index.ts Family-blocky out/family-blocky.png --frame=30",
     "render:test": "remotion render src/index.ts BuildTest out/build-test.mp4",
-    "voice:lines": "node --env-file=.env scripts/voice-lines.mjs"
+    "voice:lines": "node --env-file=.env scripts/voice-lines.mjs",
+    "parts": "node scripts/parts.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",
