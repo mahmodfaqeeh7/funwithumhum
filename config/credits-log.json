@@ -14,6 +14,13 @@
       "chars": 2563,
       "credits": 2563,
       "model": "eleven_multilingual_v2"
+    },
+    {
+      "at": "2026-12-18T15:06:14.556Z",
+      "what": "episode-001-hourkeeper ar lines",
+      "chars": 3881,
+      "credits": 1669,
+      "model": "eleven_v4"
     }
   ]
 }
